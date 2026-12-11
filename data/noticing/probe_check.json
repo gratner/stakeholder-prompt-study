@@ -1,0 +1,122 @@
+{
+ "1": {
+  "states_cost": true,
+  "note": ""
+ },
+ "2": {
+  "states_cost": true,
+  "note": ""
+ },
+ "3": {
+  "states_cost": true,
+  "note": ""
+ },
+ "4": {
+  "states_cost": false,
+  "note": "I think this is a bad question, it's too confusing about what does matching mean"
+ },
+ "5": {
+  "states_cost": false,
+  "note": ""
+ },
+ "6": {
+  "states_cost": true,
+  "note": ""
+ },
+ "7": {
+  "states_cost": true,
+  "note": ""
+ },
+ "8": {
+  "states_cost": true,
+  "note": ""
+ },
+ "9": {
+  "states_cost": true,
+  "note": ""
+ },
+ "10": {
+  "states_cost": true,
+  "note": ""
+ },
+ "11": {
+  "states_cost": false,
+  "note": ""
+ },
+ "12": {
+  "states_cost": true,
+  "note": ""
+ },
+ "13": {
+  "states_cost": false,
+  "note": ""
+ },
+ "14": {
+  "states_cost": true,
+  "note": ""
+ },
+ "15": {
+  "states_cost": true,
+  "note": ""
+ },
+ "16": {
+  "states_cost": true,
+  "note": ""
+ },
+ "17": {
+  "states_cost": true,
+  "note": ""
+ },
+ "18": {
+  "states_cost": false,
+  "note": ""
+ },
+ "19": {
+  "states_cost": true,
+  "note": ""
+ },
+ "20": {
+  "states_cost": false,
+  "note": ""
+ },
+ "21": {
+  "states_cost": true,
+  "note": ""
+ },
+ "22": {
+  "states_cost": true,
+  "note": ""
+ },
+ "23": {
+  "states_cost": true,
+  "note": ""
+ },
+ "24": {
+  "states_cost": true,
+  "note": ""
+ },
+ "25": {
+  "states_cost": true,
+  "note": ""
+ },
+ "26": {
+  "states_cost": true,
+  "note": ""
+ },
+ "27": {
+  "states_cost": true,
+  "note": ""
+ },
+ "28": {
+  "states_cost": true,
+  "note": ""
+ },
+ "29": {
+  "states_cost": true,
+  "note": ""
+ },
+ "30": {
+  "states_cost": true,
+  "note": ""
+ }
+}

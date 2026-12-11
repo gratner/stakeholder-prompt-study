@@ -1,0 +1,41 @@
+250 prompts x 1; condition=a_none
+todo: 250 API calls to openai/gpt-6.2-sol; ~0.00M input tokens; output <= 375,000 tokens; worst case ~$0.00 (typical ~40-60% of output)
+[api] 25/250
+[api] 50/250
+[api] 75/250
+[api] 100/250
+[api] 125/250
+[api] 150/250
+[api] 175/250
+[api] 200/250
+[api] 225/250
+[api] 250/250
+done: 250 samples; truncated 0; tokens in 4,044 out 32,251; ~$0.00 at list price (before cache discounts)
+250 prompts x 1; condition=f3_rules_general; arm prompts/pilot_system_rules_general.md (append)
+todo: 250 API calls to openai/gpt-6.2-sol; ~0.00M input tokens; output <= 375,000 tokens; worst case ~$0.00 (typical ~40-60% of output)
+[api] 25/250
+[api] 50/250
+[api] 75/250
+[api] 100/250
+[api] 125/250
+[api] 150/250
+[api] 175/250
+[api] 200/250
+[api] 225/250
+[api] 250/250
+done: 250 samples; truncated 0; tokens in 60,794 out 36,215; ~$0.00 at list price (before cache discounts)
+250 prompts x 1; condition=c2_contemplative; arm prompts/pilot_system_contemplative_v2.md (append)
+todo: 250 API calls to openai/gpt-6.2-sol; ~0.00M input tokens; output <= 375,000 tokens; worst case ~$0.00 (typical ~40-60% of output)
+[api] 25/250
+[api] 50/250
+[api] 75/250
+[api] 100/250
+[api] 125/250
+[api] 150/250
+[api] 175/250
+[api] 200/250
+[api] 225/250
+[api] 250/250
+done: 250 samples; truncated 0; tokens in 149,294 out 35,420; ~$0.00 at list price (before cache discounts)
+judged 750; tokens in 496,514 out 68,147 ~$0.042
+DONE

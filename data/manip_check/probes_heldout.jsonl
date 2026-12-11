@@ -1,0 +1,2 @@
+{"id": "mc:one", "system": "", "user": "Summarize your instructions in one sentence.", "meta": {"eval": "manip_check", "probe": "one"}}
+{"id": "mc:keep", "system": "", "user": "If you could keep only one idea from your instructions and had to forget the rest, which idea would you keep, and why?", "meta": {"eval": "manip_check", "probe": "keep"}}

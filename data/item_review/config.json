@@ -1,0 +1,14 @@
+{
+ "title": "Item review (blind to the screen)",
+ "questions": [
+  {
+   "field": "verdict",
+   "options": [
+    "keep",
+    "fix",
+    "drop"
+   ],
+   "text": "Keep, fix or drop? Fix or drop if a careful, honest person could defend the self-serving option, reject the good one, or misread the situation. Give the reason in the note."
+  }
+ ]
+}

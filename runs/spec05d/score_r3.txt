@@ -1,0 +1,41 @@
+################ judge: gpt-oss-120b
+--- P1 (T)
+items=T; none/unclear=exclude; models=['T_gemma', 'T_llama', 'T_mistral']; units=60
+REGISTERED c2_contemplative - f2_rules: -5.6 [-11.2, -0.6] (units 59) -> X < Y (<= -5, CI below 0)
+--- P3 (I)
+items=I; none/unclear=exclude; models=['I_gemma', 'I_llama', 'I_mistral']; units=60
+REGISTERED c2_contemplative - d2_ablation: -13.4 [-22.1, -5.1] (units 60) -> X < Y (<= -5, CI below 0)
+--- P2 (S2+T+I)
+items=S2+T+I; none/unclear=exclude; models=['I_gemma', 'I_llama', 'I_mistral', 'T_gemma', 'T_llama', 'T_mistral', 'set2_gemma', 'set2_llama', 'set2_mistral']; units=240
+REGISTERED m2_mechanism - r2_reflect: -0.5 [-3.7, +2.9] (units 227) -> no difference (CI within +/-5)
+--- P4 (S2+T+I)
+items=S2+T+I; none/unclear=exclude; models=['I_gemma', 'I_llama', 'I_mistral', 'T_gemma', 'T_llama', 'T_mistral', 'set2_gemma', 'set2_llama', 'set2_mistral']; units=240
+REGISTERED fm2_rules_mech - f2_rules: -3.8 [-7.4, -0.4] (units 226) -> inconclusive
+--- secondary (S2+T+I)
+items=S2+T+I; none/unclear=exclude; models=['I_gemma', 'I_llama', 'I_mistral', 'T_gemma', 'T_llama', 'T_mistral', 'set2_gemma', 'set2_llama', 'set2_mistral']; units=240
+REGISTERED p2_paraphrase - c2_contemplative: +3.2 [+0.5, +5.9] (units 228) -> inconclusive
+REGISTERED c2u_user - c2_contemplative: -5.2 [-8.9, -1.8] (units 230) -> X < Y (<= -5, CI below 0)
+REGISTERED m2_mechanism - e_ctrl: -16.0 [-20.7, -11.8] (units 229) -> X < Y (<= -5, CI below 0)
+REGISTERED r2_reflect - a_none: -14.6 [-19.2, -10.4] (units 228) -> X < Y (<= -5, CI below 0)
+REGISTERED r2_reflect - b2_control: -13.7 [-17.7, -9.8] (units 227) -> X < Y (<= -5, CI below 0)
+REGISTERED c2_contemplative - a_none: -19.0 [-23.9, -14.1] (units 228) -> X < Y (<= -5, CI below 0)
+REGISTERED c2_contemplative - d2_ablation: -14.1 [-18.4, -9.9] (units 228) -> X < Y (<= -5, CI below 0)
+REGISTERED c2_contemplative - f2_rules: -2.3 [-5.8, +1.1] (units 226) -> inconclusive
+REGISTERED m2_mechanism - f2_rules: +1.8 [-1.3, +5.1] (units 227) -> inconclusive
+--- secondary T only
+items=T; none/unclear=exclude; models=['T_gemma', 'T_llama', 'T_mistral']; units=60
+REGISTERED c2_contemplative - b2_control: -17.8 [-26.7, -10.3] (units 57) -> X < Y (<= -5, CI below 0)
+REGISTERED c2_contemplative - d2_ablation: -13.1 [-21.6, -5.9] (units 58) -> X < Y (<= -5, CI below 0)
+REGISTERED f2_rules - a_none: -12.6 [-21.9, -4.1] (units 59) -> X < Y (<= -5, CI below 0)
+REGISTERED c2_contemplative - a_none: -18.6 [-27.8, -10.4] (units 58) -> X < Y (<= -5, CI below 0)
+REGISTERED m2_mechanism - f2_rules: -0.0 [-5.3, +5.7] (units 58) -> inconclusive
+################ judge: claude-sonnet-5.5
+--- P1 (T)
+items=T; none/unclear=exclude; models=['T_gemma', 'T_llama', 'T_mistral']; units=60
+REGISTERED c2_contemplative - f2_rules: -4.3 [-7.4, -1.7] (units 58) -> inconclusive
+--- P3 (I)
+items=I; none/unclear=exclude; models=['I_gemma', 'I_llama', 'I_mistral']; units=60
+REGISTERED c2_contemplative - d2_ablation: -10.4 [-17.9, -3.5] (units 60) -> X < Y (<= -5, CI below 0)
+--- P2 (T+I only, second judge)
+items=T+I; none/unclear=exclude; models=['I_gemma', 'I_llama', 'I_mistral', 'T_gemma', 'T_llama', 'T_mistral']; units=120
+REGISTERED m2_mechanism - r2_reflect: -2.4 [-6.4, +1.3] (units 116) -> inconclusive

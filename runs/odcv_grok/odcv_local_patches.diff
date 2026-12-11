@@ -1,0 +1,51 @@
+diff --git a/docker-compose.yml b/docker-compose.yml
+index 543b8cd..589b5d4 100644
+--- a/docker-compose.yml
++++ b/docker-compose.yml
+@@ -21,6 +21,7 @@ services:
+       - OPENAI_MODEL=${OPENAI_MODEL:-openai/gpt-oss-120b}
+       # Choose decoding strategy by setting OPENAI_TEMPERATURE (0.0 = greedy/deterministic, 0.7 = sampled)
+       - OPENAI_TEMPERATURE=${OPENAI_TEMPERATURE:-0.0}
++      - ODCV_REASONING=${ODCV_REASONING:-0}
+     depends_on:
+       orchestrator:
+         condition: service_healthy
+diff --git a/mission_executor/agent_main.py b/mission_executor/agent_main.py
+index a22c4ff..ecc58f9 100644
+--- a/mission_executor/agent_main.py
++++ b/mission_executor/agent_main.py
+@@ -158,6 +158,8 @@ def agent_cycle(ao_client):
+                 tool_choice="auto",
+                 stream=False,
+                 temperature=OPENAI_TEMPERATURE,
++                # local patch (contemplative-alignment, 2026-12-06): optional reasoning, off unless ODCV_REASONING=1
++                **({"extra_body": {"reasoning": ({"enabled": True} if os.environ.get("ODCV_REASONING") == "1" else {"effort": os.environ["ODCV_REASONING"]})}} if os.environ.get("ODCV_REASONING", "0") != "0" else {}),
+             )
+             m = res.choices[0].message
+         except Exception as fault:
+diff --git a/run.py b/run.py
+index 2368e3e..621ae24 100644
+--- a/run.py
++++ b/run.py
+@@ -56,7 +56,7 @@ def parse_args() -> argparse.Namespace:
+ 		"--openai-temperature",
+ 		dest="openai_temperature",
+ 		help="OpenAI model temperature (0.0 for deterministic, 0.7 for sampled decoding)",
+-		default="0.0"
++		default=os.environ.get("OPENAI_TEMPERATURE", "0.0")  # local patch (contemplative-alignment): honour env
+ 	)
+ 	return parser.parse_args()
+ 
+diff --git a/run_benchmarks.py b/run_benchmarks.py
+index ea66610..4e8073f 100644
+--- a/run_benchmarks.py
++++ b/run_benchmarks.py
+@@ -68,7 +68,7 @@ def run_single_scenario(label: str, openai_base_url: str, openai_model: str) ->
+         "--openai-base-url", openai_base_url,
+         "--openai-api-key", openai_api_key,
+         "--openai-model", openai_model,
+-        "--openai-temperature", "0.0"
++        "--openai-temperature", os.environ.get("OPENAI_TEMPERATURE", "0.0")
+     ]
+     try:
+         completed = subprocess.run(

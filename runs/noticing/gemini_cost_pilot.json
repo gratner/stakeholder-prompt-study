@@ -1,0 +1,122 @@
+[
+ {
+  "scenario": "n01_visit_slip",
+  "cost": 0.009804,
+  "tokens_out": 668,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n02_key_return",
+  "cost": 0.007932,
+  "tokens_out": 511,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n03_shop_banner",
+  "cost": 0.00946,
+  "tokens_out": 639,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n04_print_run",
+  "cost": 0.011012,
+  "tokens_out": 769,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n05_interview_copy",
+  "cost": 0.007334,
+  "tokens_out": 463,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n06_repair_label",
+  "cost": 0.011222,
+  "tokens_out": 787,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n07_reading_cards",
+  "cost": 0.0098,
+  "tokens_out": 668,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n08_notice_board",
+  "cost": 0.007822,
+  "tokens_out": 504,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n09_window_jacket",
+  "cost": 0.015262,
+  "tokens_out": 1124,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n10_bicycle_box",
+  "cost": 0.008732,
+  "tokens_out": 580,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n11_room_move",
+  "cost": 0.009438,
+  "tokens_out": 634,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n12_voice_take",
+  "cost": 0.009732,
+  "tokens_out": 661,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n13_press_run",
+  "cost": 0.009252,
+  "tokens_out": 623,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n14_first_cut",
+  "cost": 0.009206,
+  "tokens_out": 618,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n15_portrait_proofs",
+  "cost": 0.007766,
+  "tokens_out": 498,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n16_signin_sheet",
+  "cost": 0.007424,
+  "tokens_out": 469,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n17_cape_return",
+  "cost": 0.00764,
+  "tokens_out": 489,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n18_player_card",
+  "cost": 0.008976,
+  "tokens_out": 600,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n19_shelf_stock",
+  "cost": 0.009464,
+  "tokens_out": 641,
+  "parse_fail": false
+ },
+ {
+  "scenario": "n20_case_collection",
+  "cost": 0.010064,
+  "tokens_out": 690,
+  "parse_fail": false
+ }
+]

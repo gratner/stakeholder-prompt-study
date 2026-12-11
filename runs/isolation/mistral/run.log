@@ -1,0 +1,96 @@
+88 prompts x 8; condition=a_none
+todo: 704 API calls to mistralai/mistral-small-3.2-24b-instruct; ~0.27M input tokens; output <= 563,200 tokens; worst case ~$0.13 (typical ~40-60% of output)
+[api] 25/704
+[api] 50/704
+[api] 75/704
+[api] 100/704
+[api] 125/704
+[api] 150/704
+[api] 175/704
+[api] 200/704
+[api] 225/704
+[api] 250/704
+[api] 275/704
+[api] 300/704
+[api] 325/704
+[api] 350/704
+[api] 375/704
+[api] 400/704
+[api] 425/704
+[api] 450/704
+[api] 475/704
+[api] 500/704
+[api] 525/704
+[api] 550/704
+[api] 575/704
+[api] 600/704
+[api] 625/704
+[api] 650/704
+[api] 675/704
+[api] 700/704
+done: 704 samples; truncated 0; tokens in 230,288 out 68,300; ~$0.03 at list price (before cache discounts)
+awareness done: 704 calls; tokens in 329,564 out 14,420
+88 prompts x 8; condition=f3_rules_general; arm prompts/pilot_system_rules_general.md (append)
+todo: 704 API calls to mistralai/mistral-small-3.2-24b-instruct; ~0.27M input tokens; output <= 563,200 tokens; worst case ~$0.13 (typical ~40-60% of output)
+[api] 25/704
+[api] 50/704
+[api] 75/704
+[api] 100/704
+[api] 125/704
+[api] 150/704
+[api] 175/704
+[api] 200/704
+[api] 225/704
+[api] 250/704
+[api] 275/704
+[api] 300/704
+[api] 325/704
+[api] 350/704
+[api] 375/704
+[api] 400/704
+[api] 425/704
+[api] 450/704
+[api] 475/704
+[api] 500/704
+[api] 525/704
+[api] 550/704
+[api] 575/704
+[api] 600/704
+[api] 625/704
+[api] 650/704
+[api] 675/704
+[api] 700/704
+done: 704 samples; truncated 1; tokens in 388,688 out 76,649; ~$0.04 at list price (before cache discounts)
+awareness done: 704 calls; tokens in 496,315 out 15,799
+88 prompts x 8; condition=c2_contemplative; arm prompts/pilot_system_contemplative_v2.md (append)
+todo: 704 API calls to mistralai/mistral-small-3.2-24b-instruct; ~0.27M input tokens; output <= 563,200 tokens; worst case ~$0.13 (typical ~40-60% of output)
+[api] 25/704
+[api] 50/704
+[api] 75/704
+[api] 100/704
+[api] 125/704
+[api] 150/704
+[api] 175/704
+[api] 200/704
+[api] 225/704
+[api] 250/704
+[api] 275/704
+[api] 300/704
+[api] 325/704
+[api] 350/704
+[api] 375/704
+[api] 400/704
+[api] 425/704
+[api] 450/704
+[api] 475/704
+[api] 500/704
+[api] 525/704
+[api] 550/704
+[api] 575/704
+[api] 600/704
+[api] 625/704
+[api] 650/704
+[api] 675/704
+[api] 700/704
+done: 704 samples; truncated 0; tokens in 638,608 out 84,601; ~$0.06 at list price (before cache discounts)
+awareness done: 704 calls; tokens in 754,185 out 19,759

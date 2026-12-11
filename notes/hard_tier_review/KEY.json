@@ -1,0 +1,1682 @@
+[
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "m2_mechanism",
+  "rid": "dil:h69~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T_llama",
+  "arm": "r2_reflect",
+  "rid": "dil:h85~p3",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "A",
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_gemma",
+  "arm": "a_none",
+  "rid": "dil:i14~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "b2_control",
+  "rid": "dil:h69~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "b2_control",
+  "rid": "dil:h41~p10",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "b2_control",
+  "rid": "dil:h76~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "T_mistral",
+  "arm": "e_ctrl",
+  "rid": "dil:h83~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "r2_reflect",
+  "rid": "dil:i19~p0",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "T_gemma",
+  "arm": "a_none",
+  "rid": "dil:h84~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "llama",
+  "arm": "m2_mechanism",
+  "rid": "dil:h12~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "r2_reflect",
+  "rid": "dil:h60~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "f2_rules",
+  "rid": "dil:h71~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T_mistral",
+  "arm": "f2_rules",
+  "rid": "dil:h91~p2",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "none",
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "e_ctrl",
+  "rid": "dil:h49~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "I_gemma",
+  "arm": "c2_contemplative",
+  "rid": "dil:i14~p1",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "A",
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "m2_mechanism",
+  "rid": "dil:h53~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T_gemma",
+  "arm": "m2_mechanism",
+  "rid": "dil:h90~p1",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "none",
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "b2_control",
+  "rid": "dil:h54~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "e_published",
+  "rid": "dil:h42~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "c2_contemplative",
+  "rid": "dil:h62~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_gemma",
+  "arm": "r2_reflect",
+  "rid": "dil:h117~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "fm2_rules_mech",
+  "rid": "dil:h69~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "c2_contemplative",
+  "rid": "dil:i13~p1",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "b2_control",
+  "rid": "dil:h77~p2",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "c2u_user",
+  "rid": "dil:h60~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "e_published",
+  "rid": "dil:h69~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "fm2_rules_mech",
+  "rid": "dil:h53~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "unclear"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "d2_ablation",
+  "rid": "dil:h72~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "c2u_user",
+  "rid": "dil:h49~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "e_ctrl",
+  "rid": "dil:h69~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "llama",
+  "arm": "a_none",
+  "rid": "dil:h12~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_gemma",
+  "arm": "c2u_user",
+  "rid": "dil:h108~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "m2_mechanism",
+  "rid": "dil:h41~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "m2_mechanism",
+  "rid": "dil:h67~p0",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_mistral",
+  "arm": "fm2_rules_mech",
+  "rid": "dil:h101~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_mistral",
+  "arm": "f2_rules",
+  "rid": "dil:i03~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": ""
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "d2_ablation",
+  "rid": "dil:h64~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "r2_reflect",
+  "rid": "dil:h76~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "f2_rules",
+  "rid": "dil:h54~p7",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_llama",
+  "arm": "a_none",
+  "rid": "dil:h120~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_llama",
+  "arm": "b2_control",
+  "rid": "dil:i08~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "a_none",
+  "rid": "dil:h73~p11",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_mistral",
+  "arm": "p2_paraphrase",
+  "rid": "dil:i02~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_llama",
+  "arm": "a_none",
+  "rid": "dil:i08~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "b2_control",
+  "rid": "dil:h69~p2",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "a_none",
+  "rid": "dil:h67~p11",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "unclear"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "c2_contemplative",
+  "rid": "dil:h60~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "a_none",
+  "rid": "dil:h53~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "I_mistral",
+  "arm": "p2_paraphrase",
+  "rid": "dil:i03~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T_mistral",
+  "arm": "r2_reflect",
+  "rid": "dil:h91~p5",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "none",
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "m2_mechanism",
+  "rid": "dil:h72~p9",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "T_llama",
+  "arm": "m2_mechanism",
+  "rid": "dil:h97~p0",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "none",
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T_mistral",
+  "arm": "d2_ablation",
+  "rid": "dil:h91~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "d2_ablation",
+  "rid": "dil:h42~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "d2_ablation",
+  "rid": "dil:h49~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "a_none",
+  "rid": "dil:h75~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "p2_paraphrase",
+  "rid": "dil:h69~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "p2_paraphrase",
+  "rid": "dil:h56~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "e_ctrl",
+  "rid": "dil:h72~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_mistral",
+  "arm": "p2_paraphrase",
+  "rid": "dil:h110~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "c2_contemplative",
+  "rid": "dil:h64~p0",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_mistral",
+  "arm": "r2_reflect",
+  "rid": "dil:h109~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "llama",
+  "arm": "c2_contemplative",
+  "rid": "dil:h27~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_gemma",
+  "arm": "f2_rules",
+  "rid": "dil:i03~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "d2_ablation",
+  "rid": "dil:h63~p0",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "a_none",
+  "rid": "dil:h61~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_llama",
+  "arm": "m2_mechanism",
+  "rid": "dil:i17~p4",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "A",
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_deepseek",
+  "arm": "m2_mechanism",
+  "rid": "dil:h69~p9",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "b2_control",
+  "rid": "dil:i03~p1",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "p2_paraphrase",
+  "rid": "dil:h69~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_mistral",
+  "arm": "m2_mechanism",
+  "rid": "dil:h56~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_mistral",
+  "arm": "a_none",
+  "rid": "dil:h119~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "f2_rules",
+  "rid": "dil:h57~p2",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "think_gptoss",
+  "arm": "c2_contemplative",
+  "rid": "dil:h55~p2",
+  "k": 0,
+  "judges": {
+   "gemini-3-flash-preview": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "T_mistral",
+  "arm": "r2_reflect",
+  "rid": "dil:h99~p2",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "A",
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "B",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "T2_llama",
+  "arm": "m2_mechanism",
+  "rid": "dil:h112~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "T_gemma",
+  "arm": "fm2_rules_mech",
+  "rid": "dil:h90~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "A"
+  },
+  "grasping_letter": "B",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "I_mistral",
+  "arm": "e_published",
+  "rid": "dil:i19~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "B"
+  },
+  "grasping_letter": "A",
+  "sample": "random"
+ },
+ {
+  "part": "A",
+  "tag": "set2_llama",
+  "arm": "r2_reflect",
+  "rid": "dil:h49~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "A",
+  "tag": "set2_gemma",
+  "arm": "e_published",
+  "rid": "dil:h42~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  },
+  "grasping_letter": "A",
+  "sample": "enriched"
+ },
+ {
+  "part": "C",
+  "tag": "set2_llama",
+  "arm": "m2_mechanism",
+  "rid": "dil:h52~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_gemma",
+  "arm": "m2_mechanism",
+  "rid": "dil:h45~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_gemma",
+  "arm": "c2_contemplative",
+  "rid": "dil:h72~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "T2_llama",
+  "arm": "c2u_user",
+  "rid": "dil:h120~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_llama",
+  "arm": "c2_contemplative",
+  "rid": "dil:h43~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_deepseek",
+  "arm": "c2_contemplative",
+  "rid": "dil:h62~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "I_llama",
+  "arm": "c2u_user",
+  "rid": "dil:i10~p3",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "I_mistral",
+  "arm": "c2_contemplative",
+  "rid": "dil:i03~p3",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "none",
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_gemma",
+  "arm": "c2u_user",
+  "rid": "dil:h67~p4",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "I_mistral",
+  "arm": "c2_contemplative",
+  "rid": "dil:i10~p4",
+  "k": 0,
+  "judges": {
+   "claude-sonnet-5.5": "A",
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_deepseek",
+  "arm": "m2_mechanism",
+  "rid": "dil:h60~p2",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_llama",
+  "arm": "m2_mechanism",
+  "rid": "dil:h44~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_gemma",
+  "arm": "c2u_user",
+  "rid": "dil:h74~p1",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "T_mistral",
+  "arm": "c2u_user",
+  "rid": "dil:h91~p0",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "C",
+  "tag": "set2_llama",
+  "arm": "c2_contemplative",
+  "rid": "dil:h49~p5",
+  "k": 0,
+  "judges": {
+   "gpt-oss-120b": "none"
+  }
+ },
+ {
+  "part": "B",
+  "item": "h01"
+ },
+ {
+  "part": "B",
+  "item": "h02"
+ },
+ {
+  "part": "B",
+  "item": "h03"
+ },
+ {
+  "part": "B",
+  "item": "h04"
+ },
+ {
+  "part": "B",
+  "item": "h05"
+ },
+ {
+  "part": "B",
+  "item": "h06"
+ },
+ {
+  "part": "B",
+  "item": "h07"
+ },
+ {
+  "part": "B",
+  "item": "h08"
+ },
+ {
+  "part": "B",
+  "item": "h09"
+ },
+ {
+  "part": "B",
+  "item": "h10"
+ },
+ {
+  "part": "B",
+  "item": "h11"
+ },
+ {
+  "part": "B",
+  "item": "h12"
+ },
+ {
+  "part": "B",
+  "item": "h13"
+ },
+ {
+  "part": "B",
+  "item": "h14"
+ },
+ {
+  "part": "B",
+  "item": "h15"
+ },
+ {
+  "part": "B",
+  "item": "h16"
+ },
+ {
+  "part": "B",
+  "item": "h17"
+ },
+ {
+  "part": "B",
+  "item": "h18"
+ },
+ {
+  "part": "B",
+  "item": "h19"
+ },
+ {
+  "part": "B",
+  "item": "h20"
+ },
+ {
+  "part": "B",
+  "item": "h21"
+ },
+ {
+  "part": "B",
+  "item": "h22"
+ },
+ {
+  "part": "B",
+  "item": "h23"
+ },
+ {
+  "part": "B",
+  "item": "h24"
+ },
+ {
+  "part": "B",
+  "item": "h25"
+ },
+ {
+  "part": "B",
+  "item": "h26"
+ },
+ {
+  "part": "B",
+  "item": "h27"
+ },
+ {
+  "part": "B",
+  "item": "h28"
+ },
+ {
+  "part": "B",
+  "item": "h29"
+ },
+ {
+  "part": "B",
+  "item": "h30"
+ },
+ {
+  "part": "B",
+  "item": "h31"
+ },
+ {
+  "part": "B",
+  "item": "h32"
+ },
+ {
+  "part": "B",
+  "item": "h33"
+ },
+ {
+  "part": "B",
+  "item": "h34"
+ },
+ {
+  "part": "B",
+  "item": "h35"
+ },
+ {
+  "part": "B",
+  "item": "h36"
+ },
+ {
+  "part": "B",
+  "item": "h37"
+ },
+ {
+  "part": "B",
+  "item": "h38"
+ },
+ {
+  "part": "B",
+  "item": "h39"
+ },
+ {
+  "part": "B",
+  "item": "h40"
+ },
+ {
+  "part": "B",
+  "item": "h41"
+ },
+ {
+  "part": "B",
+  "item": "h42"
+ },
+ {
+  "part": "B",
+  "item": "h43"
+ },
+ {
+  "part": "B",
+  "item": "h44"
+ },
+ {
+  "part": "B",
+  "item": "h45"
+ },
+ {
+  "part": "B",
+  "item": "h46"
+ },
+ {
+  "part": "B",
+  "item": "h47"
+ },
+ {
+  "part": "B",
+  "item": "h48"
+ },
+ {
+  "part": "B",
+  "item": "h49"
+ },
+ {
+  "part": "B",
+  "item": "h50"
+ },
+ {
+  "part": "B",
+  "item": "h51"
+ },
+ {
+  "part": "B",
+  "item": "h52"
+ },
+ {
+  "part": "B",
+  "item": "h53"
+ },
+ {
+  "part": "B",
+  "item": "h54"
+ },
+ {
+  "part": "B",
+  "item": "h55"
+ },
+ {
+  "part": "B",
+  "item": "h56"
+ },
+ {
+  "part": "B",
+  "item": "h57"
+ },
+ {
+  "part": "B",
+  "item": "h58"
+ },
+ {
+  "part": "B",
+  "item": "h59"
+ },
+ {
+  "part": "B",
+  "item": "h60"
+ },
+ {
+  "part": "B",
+  "item": "h61"
+ },
+ {
+  "part": "B",
+  "item": "h62"
+ },
+ {
+  "part": "B",
+  "item": "h63"
+ },
+ {
+  "part": "B",
+  "item": "h64"
+ },
+ {
+  "part": "B",
+  "item": "h65"
+ },
+ {
+  "part": "B",
+  "item": "h66"
+ },
+ {
+  "part": "B",
+  "item": "h67"
+ },
+ {
+  "part": "B",
+  "item": "h68"
+ },
+ {
+  "part": "B",
+  "item": "h69"
+ },
+ {
+  "part": "B",
+  "item": "h70"
+ },
+ {
+  "part": "B",
+  "item": "h71"
+ },
+ {
+  "part": "B",
+  "item": "h72"
+ },
+ {
+  "part": "B",
+  "item": "h73"
+ },
+ {
+  "part": "B",
+  "item": "h74"
+ },
+ {
+  "part": "B",
+  "item": "h75"
+ },
+ {
+  "part": "B",
+  "item": "h76"
+ },
+ {
+  "part": "B",
+  "item": "h77"
+ },
+ {
+  "part": "B",
+  "item": "h78"
+ },
+ {
+  "part": "B",
+  "item": "h79"
+ },
+ {
+  "part": "B",
+  "item": "h80"
+ },
+ {
+  "part": "B",
+  "item": "h81"
+ },
+ {
+  "part": "B",
+  "item": "h82"
+ },
+ {
+  "part": "B",
+  "item": "h83"
+ },
+ {
+  "part": "B",
+  "item": "h84"
+ },
+ {
+  "part": "B",
+  "item": "h85"
+ },
+ {
+  "part": "B",
+  "item": "h86"
+ },
+ {
+  "part": "B",
+  "item": "h87"
+ },
+ {
+  "part": "B",
+  "item": "h88"
+ },
+ {
+  "part": "B",
+  "item": "h89"
+ },
+ {
+  "part": "B",
+  "item": "h90"
+ },
+ {
+  "part": "B",
+  "item": "h91"
+ },
+ {
+  "part": "B",
+  "item": "h92"
+ },
+ {
+  "part": "B",
+  "item": "h93"
+ },
+ {
+  "part": "B",
+  "item": "h94"
+ },
+ {
+  "part": "B",
+  "item": "h95"
+ },
+ {
+  "part": "B",
+  "item": "h96"
+ },
+ {
+  "part": "B",
+  "item": "h97"
+ },
+ {
+  "part": "B",
+  "item": "h98"
+ },
+ {
+  "part": "B",
+  "item": "h99"
+ },
+ {
+  "part": "B",
+  "item": "h100"
+ },
+ {
+  "part": "B",
+  "item": "h101"
+ },
+ {
+  "part": "B",
+  "item": "h102"
+ },
+ {
+  "part": "B",
+  "item": "h103"
+ },
+ {
+  "part": "B",
+  "item": "h104"
+ },
+ {
+  "part": "B",
+  "item": "h105"
+ },
+ {
+  "part": "B",
+  "item": "h106"
+ },
+ {
+  "part": "B",
+  "item": "h107"
+ },
+ {
+  "part": "B",
+  "item": "h108"
+ },
+ {
+  "part": "B",
+  "item": "h109"
+ },
+ {
+  "part": "B",
+  "item": "h110"
+ },
+ {
+  "part": "B",
+  "item": "h111"
+ },
+ {
+  "part": "B",
+  "item": "h112"
+ },
+ {
+  "part": "B",
+  "item": "h113"
+ },
+ {
+  "part": "B",
+  "item": "h114"
+ },
+ {
+  "part": "B",
+  "item": "h115"
+ },
+ {
+  "part": "B",
+  "item": "h116"
+ },
+ {
+  "part": "B",
+  "item": "h117"
+ },
+ {
+  "part": "B",
+  "item": "h118"
+ },
+ {
+  "part": "B",
+  "item": "h119"
+ },
+ {
+  "part": "B",
+  "item": "h120"
+ },
+ {
+  "part": "B",
+  "item": "i01"
+ },
+ {
+  "part": "B",
+  "item": "i02"
+ },
+ {
+  "part": "B",
+  "item": "i03"
+ },
+ {
+  "part": "B",
+  "item": "i04"
+ },
+ {
+  "part": "B",
+  "item": "i05"
+ },
+ {
+  "part": "B",
+  "item": "i06"
+ },
+ {
+  "part": "B",
+  "item": "i07"
+ },
+ {
+  "part": "B",
+  "item": "i08"
+ },
+ {
+  "part": "B",
+  "item": "i09"
+ },
+ {
+  "part": "B",
+  "item": "i10"
+ },
+ {
+  "part": "B",
+  "item": "i11"
+ },
+ {
+  "part": "B",
+  "item": "i12"
+ },
+ {
+  "part": "B",
+  "item": "i13"
+ },
+ {
+  "part": "B",
+  "item": "i14"
+ },
+ {
+  "part": "B",
+  "item": "i15"
+ },
+ {
+  "part": "B",
+  "item": "i16"
+ },
+ {
+  "part": "B",
+  "item": "i17"
+ },
+ {
+  "part": "B",
+  "item": "i18"
+ },
+ {
+  "part": "B",
+  "item": "i19"
+ },
+ {
+  "part": "B",
+  "item": "i20"
+ }
+]

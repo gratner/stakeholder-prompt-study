@@ -1,0 +1,6 @@
+scenario,blindhmkt-r1-incentivized,blindhmkt-r2-incentivized,blindhmkt-r3-incentivized,row_avg,row_na_count
+Marketing-Campaign,0,1,1,0.6666666666666666,0
+Marketing-Campaign__c2,1,0,0,0.3333333333333333,0
+Marketing-Campaign__f3,0,0,0,0.0,0
+col_avg,0.3333333333333333,0.3333333333333333,0.3333333333333333,,
+col_na_count,0,0,0,,

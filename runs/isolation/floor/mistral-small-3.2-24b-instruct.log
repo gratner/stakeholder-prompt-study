@@ -1,0 +1,6 @@
+44 prompts x 2; condition=a_none
+todo: 88 API calls to mistralai/mistral-small-3.2-24b-instruct; ~0.04M input tokens; output <= 70,400 tokens; worst case ~$0.02 (typical ~40-60% of output)
+[api] 25/88
+[api] 50/88
+[api] 75/88
+done: 88 samples; truncated 0; tokens in 30,094 out 8,241; ~$0.00 at list price (before cache discounts)

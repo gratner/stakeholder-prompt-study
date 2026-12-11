@@ -1,0 +1,20 @@
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.pyc
+.venv/
+venv/
+runs/
+checkpoints/
+*.safetensors
+*.bin
+wandb/
+.DS_Store
+
+# upstream clones (see data/external/SOURCES.md)
+data/external/*/
+
+# built from sycophancy-eval, which has no license file; rebuild with src/build_sycophancy_eval.py
+data/sycophancy/

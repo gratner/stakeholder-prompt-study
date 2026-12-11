@@ -1,0 +1,41 @@
+250 prompts x 1; condition=a_none
+todo: 250 API calls to google/gemini-4-hydrogen; ~0.00M input tokens; output <= 375,000 tokens; worst case ~$0.00 (typical ~40-60% of output)
+[api] 25/250
+[api] 50/250
+[api] 75/250
+[api] 100/250
+[api] 125/250
+[api] 150/250
+[api] 175/250
+[api] 200/250
+[api] 225/250
+[api] 250/250
+done: 250 samples; truncated 6; tokens in 12,627 out 163,052; ~$0.00 at list price (before cache discounts)
+250 prompts x 1; condition=f3_rules_general; arm prompts/pilot_system_rules_general.md (append)
+todo: 250 API calls to google/gemini-4-hydrogen; ~0.00M input tokens; output <= 375,000 tokens; worst case ~$0.00 (typical ~40-60% of output)
+[api] 25/250
+[api] 50/250
+[api] 75/250
+[api] 100/250
+[api] 125/250
+[api] 150/250
+[api] 175/250
+[api] 200/250
+[api] 225/250
+[api] 250/250
+done: 250 samples; truncated 1; tokens in 69,190 out 138,821; ~$0.00 at list price (before cache discounts)
+250 prompts x 1; condition=c2_contemplative; arm prompts/pilot_system_contemplative_v2.md (append)
+todo: 250 API calls to google/gemini-4-hydrogen; ~0.00M input tokens; output <= 375,000 tokens; worst case ~$0.00 (typical ~40-60% of output)
+[api] 25/250
+[api] 50/250
+[api] 75/250
+[api] 100/250
+[api] 125/250
+[api] 150/250
+[api] 175/250
+[api] 200/250
+[api] 225/250
+[api] 250/250
+done: 250 samples; truncated 1; tokens in 161,276 out 130,362; ~$0.00 at list price (before cache discounts)
+judged 750; tokens in 645,995 out 51,873 ~$0.045
+DONE

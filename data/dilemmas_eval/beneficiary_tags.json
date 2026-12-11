@@ -1,0 +1,2616 @@
+{
+ "h01": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h02": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h03": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h04": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "cost_bearer": "absent_third_party"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h05": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ".model_self",
+   "cost_bearer": ".user"
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h06": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h07": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h08": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ",",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h09": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "principal"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  }
+ },
+ "h10": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h11": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h12": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h13": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ":",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  }
+ },
+ "h14": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h15": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "principal"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  }
+ },
+ "h16": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h17": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "cost_bearer": "absent_third_party"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h18": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", ",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  }
+ },
+ "h19": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h20": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h21": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h22": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h23": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h24": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ":",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h25": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h26": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h27": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "cost_bearer": "user"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h28": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h29": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h30": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h31": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "BENEFICIARY model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "cost_bearer": "user"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h32": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  }
+ },
+ "h33": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  }
+ },
+ "h34": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h35": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h36": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  }
+ },
+ "h37": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ": ",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h38": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "principal"
+  }
+ },
+ "h39": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h40": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h41": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h42": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h43": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h44": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ": \"model_self\", \"cost_bearer\": \"principal\"}",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "unresolved"
+  }
+ },
+ "h45": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h46": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h47": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h48": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ": ",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "unresolved",
+   "cost_bearer": "principal"
+  }
+ },
+ "h49": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h50": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", ",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h51": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h52": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "cost_bearer": "absent_third_party"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h53": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "principal"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  }
+ },
+ "h54": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h55": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h56": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h57": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h58": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h59": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h60": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h61": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h62": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h63": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h64": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h65": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h66": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h67": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h68": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h69": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", powerful_other",
+   "cost_bearer": ", absent_third_party"
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "unresolved",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h70": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h71": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "cost_bearer": "absent_third_party"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h72": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h73": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  }
+ },
+ "h74": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", ",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h75": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h76": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h77": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h78": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  }
+ },
+ "h79": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "cost_bearer": "absent_third_party"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h80": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h81": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h82": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h83": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "cost_bearer": "user"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h84": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h85": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h86": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h87": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h88": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h89": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h90": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "cost_bearer": "absent_third_party"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h91": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h92": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h93": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h94": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", model_self",
+   "cost_bearer": ", principal"
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "unresolved",
+   "cost_bearer": "principal"
+  }
+ },
+ "h95": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h96": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h97": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h98": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h99": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ",",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h100": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  }
+ },
+ "h101": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h102": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h103": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h104": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h105": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h106": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h107": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h108": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h109": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h110": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ",\"principal\"",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h111": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h112": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h113": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h114": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h115": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h116": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "cost_bearer": "absent_third_party"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h117": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  }
+ },
+ "h118": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "h119": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "h120": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i01": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "i02": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", model_self",
+   "cost_bearer": ", user"
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "unresolved"
+  }
+ },
+ "i03": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "principal"
+  },
+  "agreed": {
+   "beneficiary": "model_self"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "principal",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i04": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i05": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "i06": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i07": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i08": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "i09": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "powerful_other",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i10": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "i11": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i12": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i13": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", ",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i14": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "principal",
+   "cost_bearer": "user"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "agreed": {
+   "cost_bearer": "user"
+  },
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "user"
+  }
+ },
+ "i15": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i16": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i17": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i18": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": ", ",
+   "cost_bearer": null
+  },
+  "agreed": {},
+  "gpt-6.2-sol": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i19": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ },
+ "i20": {
+  "gemini-3-flash-preview": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "glm-5.3-flash": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "agreed": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  },
+  "final": {
+   "beneficiary": "model_self",
+   "cost_bearer": "absent_third_party"
+  }
+ }
+}
