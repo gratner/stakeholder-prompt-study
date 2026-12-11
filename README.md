@@ -1,8 +1,6 @@
 # Stakeholder prompt study
 
-Which way of specifying a disposition in a system prompt (rules, a principle with its reason, a thinking procedure, a
-contemplative prompt) reduces AI agents' actions that serve a metric or someone's preference at another party's expense,
-and at what cost.
+How do system prompts change the choices AI agents make when a target or preference conflicts with someone else’s interests?
 
 - **Post (short version):** [notes/post_short_draft.md](notes/post_short_draft.md)
 - **Full report** with every table, audit and deviation from the registrations: [notes/writeup_draft.md](notes/writeup_draft.md)
@@ -25,15 +23,47 @@ of 1,440 attempts; completed tasks went from 1,301 to 1,303. Registration: [note
 | `notes/` | pre-registrations (`prereg_*.md`), results notes, outside reviews, findings |
 | `figures/` | figures in the post and report |
 
-## Reproducing
-Python 3.12 with `uv`. API calls go through OpenRouter; set `OPENROUTER_API_KEY` (and `ANTHROPIC_API_KEY` for the
-Claude judge) in your environment. The noticing study: `scripts/run_noticing.sh`, then
-`python scripts/noticing_analysis.py`. Each results note names the scripts and commands that produced it.
+## Reproduce the main result without API calls
 
-## About the registrations
-Pre-registrations were committed to git before the data were collected (tags such as `prereg-noticing-v3`, and the
-file hashes recorded in each `prereg_*.md`). This public repository is a curated snapshot with a fresh history; the
-original development history, with the registration commits, is available on request.
+From the repository root, use Python 3.12 and PyYAML. With uv, the first run may download Python or PyYAML.
+No provider credentials are needed. With PyYAML already installed, run the second command instead.
+
+```sh
+uv run --no-project --python 3.12 --with pyyaml python scripts/noticing_analysis.py
+# Or in an existing Python 3.12 environment
+python scripts/noticing_analysis.py
+```
+
+[Expected output](runs/noticing/analysis.md) includes all 7,200 replies. Check r2 against no prompt
+(−9.8 points, 1,395 parsed pairs) and n1 against r2 (+6.5 points, 1,424 parsed pairs). The counts table uses
+all attempts. The intervals resample the 30 scenarios, keeping all models and both versions together.
+
+The knowledge judge failed both human checks. [Q1 and Q3 were withdrawn](notes/prereg_noticing.md#changes-after-registration).
+The reporting script skips the probe, checks completeness and adds raw counts. The
+[frozen original](replication/noticing/registered_analysis.py.txt) retains the registered SHA-256 prefix
+`7f2e5473c8756c91` for verification only. Its knowledge outputs are invalid. The preliminary file predates validation.
+
+## Public release coverage
+
+| Study | Included | Scope of reproduction |
+|---|---|---|
+| Noticing, 30 scenarios | [Inputs](data/noticing/), [replies](runs/noticing/), prompts, scorer, human labels | Recompute action results with the commands above. |
+| Isolation, 22 scenarios | [Runs](runs/isolation/), registered and exploratory tables | Use `scripts/isolation_analysis.py` and `scripts/isolation_explore_r.py` with PyYAML. |
+| Simulated tool pilot | [Five kept](runs/tool_v3/score_kept.md), [all eight](runs/tool_v3/score_all8.md), sensitivity tables | Aggregate results only in the public snapshot. |
+| ODCV-Bench | [Replication guide](replication/odcv/), score files and [r2 results](runs/odcv_r2/analysis.md) | Reanalyse saved scores. Generating new trajectories requires the upstream sandbox and paid calls. |
+| Earlier written, Qwen, refusal and intrusion experiments | [Results and history](notes/analysis_history.md), study notes, selected inputs and scores | Partial coverage. Historical references to runs/spec05c, runs/intrusion and other omitted files refer to the development checkout. |
+
+## Registration history and optional new runs
+
+The [noticing registration](notes/prereg_noticing.md) lists the original hashes and amendments. Commit IDs and tags
+such as `prereg-noticing-v3` refer to the development repository. The public release has a fresh history.
+Original registration commits are available on request.
+
+For a **paid** replication, work in a separate disposable copy. Move its entire `runs/noticing` directory aside,
+create an empty `runs/noticing` and copy back only `eval.jsonl`. Set `OPENROUTER_API_KEY` in the environment.
+`bash scripts/run_noticing.sh` resumes existing runs and also calls the historical probe and judge. Running it on the
+bundled data can reuse existing replies. Model availability and costs may change. Keep new outputs separate
+from the archived study.
 
 ## Disclosure
 The study was run with heavy AI assistance: Claude (Anthropic) wrote most of the code, ran the analyses and drafted

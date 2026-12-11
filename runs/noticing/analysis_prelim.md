@@ -1,3 +1,5 @@
+> Historical preliminary output. The knowledge probe had not been validated. Q1 and Q3 were later withdrawn. See [the final action results](analysis.md).
+
 # Noticing study: registered analysis
 
 ## Harm rates (% of parsed replies)

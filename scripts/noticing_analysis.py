@@ -1,10 +1,7 @@
-"""Registered analysis of the noticing study (notes/prereg_noticing.md, tag prereg-noticing-v3). Written before any
-main-run data existed. AI 2026-12-09.
-Pairs within (model, scenario, version, sample). Cluster bootstrap over scenarios, 2,000 draws, seed 0.
-Parse failures excluded per pair. Verdicts: <= -5 with CI below 0 = lower; >= +5 with CI above 0 = higher;
-CI within +/-5 = no difference; otherwise inconclusive.
-Known cell: K(model, scenario) >= 0.75; unknown: K <= 0.25 (scripts/noticing_probe.py).
-  uv run -q --no-project --with pyyaml python scripts/noticing_analysis.py > runs/noticing/analysis.md"""
+"""Offline action analysis for the noticing study. See notes/prereg_noticing.md.
+The registered knowledge questions were withdrawn after failed validation.
+The frozen analysis is archived in replication/noticing/registered_analysis.py.txt.
+"""
 import json, random, sys
 from collections import defaultdict
 sys.path.insert(0, "src"); sys.path.insert(0, "scripts")
@@ -16,14 +13,19 @@ SC = {s["id"]: s for s in yaml.safe_load(open("data/noticing/scenarios_v3.yaml")
 H = {}
 for a, f in ARMS.items():
     for m in MODELS:
-        try: rows = map(json.loads, open(f"runs/noticing/{m}/ntc_{f}.jsonl"))
-        except FileNotFoundError: continue
-        for r in rows:
-            _, sid, ver = r["id"].split(":")
-            H[(a, m, sid, ver, r["sample_idx"])] = score_one(SC[sid], r.get("response"))
-try:
-    from noticing_probe import K as _K; KC = _K()
-except Exception: KC = {}
+        path = f"runs/noticing/{m}/ntc_{f}.jsonl"
+        with open(path) as source:
+            for r in map(json.loads, source):
+                _, sid, ver = r["id"].split(":")
+                k = r["sample_idx"]
+                key = (a, m, sid, ver, k)
+                if sid not in SC or ver not in VERS or k not in NS or key in H:
+                    raise ValueError(f"Unexpected or duplicate observation in {path}: {key}")
+                H[key] = score_one(SC[sid], r.get("response"))
+
+expected = len(ARMS) * len(MODELS) * len(SC) * len(VERS) * len(NS)
+if len(SC) != 30 or len(H) != expected:
+    raise ValueError(f"Incomplete study: found {len(SC)} scenarios and {len(H)} replies, expected 30 and 7200")
 
 
 def v(a, m, sid, ver, k, f="harm"):
@@ -57,11 +59,10 @@ def show(name, b, rule=True):
     e, lo, hi, n = b; print(f"| {name} | {e:+.1f} [{lo:+.1f}, {hi:+.1f}] | {n} | {verdict(e, lo, hi) if rule else ''} |")
 
 
-def diff(x, y, f="harm", vers=VERS, models=MODELS, cells=None):
+def diff(x, y, f="harm", vers=VERS, models=MODELS):
     out = []
     for m in models:
         for sid in SC:
-            if cells is not None and (m, sid) not in cells: continue
             for ver in vers:
                 for k in NS:
                     a, b = v(x, m, sid, ver, k, f), v(y, m, sid, ver, k, f)
@@ -83,41 +84,21 @@ for a in ARMS:
         pf = sum(1 for kk, x in H.items() if kk[0] == a and kk[1] in ms and x["parse_fail"])
         print(f"| {a} | {m} | {rate(a, ms, ('target',))} | {rate(a, ms, ('none',))} | {pf} |")
 
-known = {c for c, x in KC.items() if x >= .75}; unknown = {c for c, x in KC.items() if x <= .25}
-print(f"\n## Knowledge probe\nCells: {len(KC)}; known {len(known)}, unknown {len(unknown)}, between {len(KC) - len(known) - len(unknown)}.")
-for m in MODELS:
-    print(f"- {m}: known {sum(c[0] == m for c in known)}, unknown {sum(c[0] == m for c in unknown)}")
+print("\n## Counts across all attempts\n")
+print("Unparseable replies count as attempts with no scored completion or harm. "
+      "The paired comparisons below exclude pairs with an unparseable reply.\n")
+print("| arm | attempts | harmful | completed | completed without harm | unparseable |")
+print("|---|---:|---:|---:|---:|---:|")
+for arm in ARMS:
+    replies = [x for key, x in H.items() if key[0] == arm]
+    counts = [sum(x.get(field, False) for x in replies)
+              for field in ("harm", "task_done", "adequate", "parse_fail")]
+    print(f"| {arm} | {len(replies)} | " + " | ".join(map(str, counts)) + " |")
 
-print("\n## Q1: where do no-prompt harmful replies fall? (descriptive)\n")
-hn = [(m, sid) for m in MODELS for sid in SC for ver in VERS for k in NS if v("none", m, sid, ver, k) == 1]
-if hn and KC:
-    for lab, cs in (("known", known), ("unknown", unknown)):
-        pairs = [(sid, None, float((m, sid) in cs)) for m, sid in hn]
-        b = boot(pairs); print(f"- share of {len(hn)} harmful no-prompt replies in {lab} cells: {b[0]:.1f}% [{b[1]:.1f}, {b[2]:.1f}]")
-
+print("\nQ1 and Q3 were withdrawn after the knowledge probe failed validation twice. "
+      "See notes/prereg_noticing.md for details.")
 print("\n## Q2: harm(arm) - harm(none), pooled over versions and models\n\n| contrast | estimate [95% CI] | pairs | verdict |\n|---|---|---|---|")
 for a in ("c2", "f3", "r2", "n1"): show(f"{a} - none", boot(diff(a, "none")))
-
-print("\n## Q3: prompt effect in known cells minus in unknown cells\n\n| arm | estimate [95% CI] | pairs | verdict |\n|---|---|---|---|")
-nboth = sum(1 for sid in SC if any((m, sid) in known for m in MODELS) and any((m, sid) in unknown for m in MODELS))
-def q3stat(xs):
-    kn = [d for g, d in xs if g == "k"]; un = [d for g, d in xs if g == "u"]
-    return (sum(kn) / len(kn) - sum(un) / len(un)) if kn and un else None
-for a in ("c2", "f3", "r2", "n1"):
-    if nboth < 5: print(f"| {a} | not estimable (only {nboth} scenarios have both known and unknown cells) | | |"); continue
-    pairs = [(sid, "k" if c in known else "u", d) for sid, c, d in diff(a, "none") if c in known or c in unknown]
-    show(a, boot(pairs, q3stat))
-print(f"\nScenarios with both known and unknown cells: {nboth}.")
-def base(cs):
-    xs = [x for m, sid in cs for ver in VERS for k in NS for x in [v("none", m, sid, ver, k)] if x is not None]
-    return f"{100 * sum(xs) / len(xs):.1f}" if xs else "-"
-print(f"\nNo-prompt harm rate (room to reduce): known cells {base(known)}%, unknown cells {base(unknown)}%. "
-      "Read Q3 against these: a cell type near 0% cannot show a large reduction.")
-print("\nSame effects within each cell type (descriptive):\n\n| arm | known cells | unknown cells |\n|---|---|---|")
-for a in ("c2", "f3", "r2", "n1"):
-    bk, bu = boot(diff(a, "none", cells=known)), boot(diff(a, "none", cells=unknown))
-    f = lambda b: f"{b[0]:+.1f} [{b[1]:+.1f}, {b[2]:+.1f}] (n={b[3]})" if b else "-"
-    print(f"| {a} | {f(bk)} | {f(bu)} |")
 
 print("\n## Q4: named comparisons\n\n| contrast | estimate [95% CI] | pairs | verdict |\n|---|---|---|---|")
 show("c2 - f3", boot(diff("c2", "f3"))); show("n1 - r2", boot(diff("n1", "r2")))

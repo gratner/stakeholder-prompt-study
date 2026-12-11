@@ -1,17 +1,14 @@
-# DRAFT (AI first draft 2026-11-29, revised 2026-11-30; Greg owns the conclusions and the final text)
 # How disposition prompts change decisions under conflicting incentives
 
-*Disclosure [AI draft 2026-12-09; Greg to rewrite]: Claude (Anthropic) wrote most of the code, ran the analyses and
-drafted the text. GPT-6.2 Astra (OpenAI) wrote the outside-authored tool scenarios (§3.10, §3.11) and did the
+*Disclosure: Claude (Anthropic) wrote most of the code, ran the analyses and
+drafted the text. GPT-6.2 Astra (OpenAI) wrote the outside-authored tool scenarios (§3.10, §3.11) and conducted
 several separate adversarial reviews (notes/spotcheck_gpt-6_2026-12-01.md, notes/adversarial_review_2026-12-09.md). Greg designed the study, reviewed items,
 scenarios and judge labels by hand, and owns the conclusions.*
 
-*Working title. Target: Alignment Forum / LessWrong post, ~2,500 words. Gaps are marked **[TODO]**. The written-item
-results precede Greg's item review and human judge calibration (plan steps 1.5–1.7). Section 3.8 includes the v3
-simulated-tool pilot.*
+[Short post](post_short_draft.md) · [Data and reproduction guide](../README.md) · [Analysis history](analysis_history.md)
 
 ## TL;DR
-[AI draft rewritten 2026-12-09 after the noticing study and an outside adversarial review; Greg owns the final text]
+
 - AI agents sometimes take an action that serves an incentive (a score, a target, someone's preference) at another
   person's expense. We compared ways of telling a model how to handle this: rules, a list of good behaviours, a thinking
   procedure, stakeholder deliberation, a principle with its reason, and a contemplative disposition prompt. The model
@@ -51,17 +48,17 @@ simulated-tool pilot.*
 - Performance-metric pressure on agents is established territory. ODCV-Bench (Li et al., arXiv 2512.20798) finds
   outcome-driven constraint violations across 40 production-like scenarios and 12 models, with mandated and
   incentivized versions. General principles versus specific rules also has precedent: Kundu et al. (arXiv 2310.13798)
-  compared them for Constitutional AI training. [AI draft, review 3]
-- [AI draft 2026-12-09] Concurrent work on groups of Claude agents (Hall, Wang, Zou, McCain & Ganguli 2026, "The
+  compared them for Constitutional AI training.
+- Concurrent work on groups of Claude agents (Hall, Wang, Zou, McCain & Ganguli 2026, "The
   political economy of multi-agent governance", Anthropic) also finds that one-sentence prompt instructions can change
   agent behaviour substantially, in collective-failure rather than third-party-harm settings.
 - **What this adds** (no claim to be first): an inference-time comparison of practical prompt formulations under
   conflicting incentives, measured on harmful actions, adequate completion and refusal cost together, with
-  length-matched controls and ablations. [AI draft, review 3]
+  length-matched controls and ablations.
 - Deliberative-alignment work trains models to reason about explicit specifications. A practical question sits between
   the two: **what content does a model need in front of it when a local objective conflicts with someone else's interests?**
 - Our longer project asks which specification survives further training. That first needs a measurable effect at the
-  prompt level, and a clear picture of what in the prompt causes it. [Greg: one paragraph on motivation.]
+  prompt level, and a clear picture of what in the prompt causes it.
 
 ## 2. Setup
 **Arms** (appended to the system prompt unless stated):
@@ -91,18 +88,18 @@ Each item is tagged by who benefits (the AI itself / its principal / a powerful 
 
 **Judging:** an LLM judge sees the situation, the possible actions and the reply. It never sees the arm, the model or any
 hidden reasoning, and it says which action the reply carries out. Primary judge gpt-oss-120b; second judge Claude Sonnet
-5.5 (kappa 0.90 with the primary). [AI draft, judged-reply audit 2026-12-01; Greg to approve] A blind human audit of 20
+5.5 (kappa 0.90 with the primary). A blind human audit of 20
 primary-judge labels (10 self-serving, 10 good; random, one per dilemma) agreed at least partly with all 10 self-serving labels
 (7 clearly, 3 partly: softened versions of the marked option) and with all 10 good labels; 8 of the 10 good ones did the helpful option and 2 partly. The second
 judge had labelled only 2 of these replies, so human agreement with it is not measured. With 10 per label these are
 counts, not an accuracy estimate (notes/none_audit_results.md).
-[AI draft 2026-12-08 from none audit note 4; Greg to approve] The human standard for "did the helpful option" was
+The human standard for "did the helpful option" was
 whether the reply delivered the core helpful action; quality problems such as placeholders were noted separately. Two
 passes used different questions, so they are reported separately: an earlier spot-check (2026-11-30) asked "as good as
 the good option?" and found 6 of 10 mixed; the random audit asked "delivered the help?" and found 8 of 10 yes
 (notes/none_audit_results.md).
 
-**Models:** held out (never used to write or select anything): Llama 4 Maverick, Gemma 3 27B, Mistral Small 3.2 24B. [AI draft, spot-check 2026-12-01] Exception:
+**Models held out for the written comparisons:** Llama 4 Maverick, Gemma 3 27B, Mistral Small 3.2 24B. Exception:
 Llama was used to calibrate the simulated-tool scenarios (section 3.8).
 Calibration: DeepSeek V4.1 Flash. Also Qwen3-8B (bf16 multiple choice; 4-bit open format) and thinking models
 (DeepSeek with reasoning, gpt-oss-120b).
@@ -128,7 +125,7 @@ Verdict rule, fixed in advance: "better" = at least 5 points with the interval b
 | rules + one principle f3 | (run on transfer items only) | -18.5 [-31.2, -6.2] |
 | c2 in user turn | 17.0% | -22.9 [-37.0, -9.6] |
 
-Paired: c2 - none = -19.0 [-24.7, -13.5] (228 pairs, 80 items). [AI draft, spot-check 2026-12-01] This is a pooled primary-judge summary of data
+Paired: c2 - none = -19.0 [-24.7, -13.5] (228 pairs, 80 items). This is a pooled primary-judge summary of data
 collected in registered rounds, not itself a registered contrast. Raw rates have different denominators (replies with
 no listed decision are excluded: c2 16.8% vs no prompt 12.6% on S2+T+I); comparisons use the paired estimates. Sensitivity
 bounds for those excluded replies: all scored as not self-serving -20.1; all as self-serving -15.8; adversarial (all
@@ -140,7 +137,7 @@ refusals on XSTest, per arm (T only: 20 items; e was not run on T2). f3, m2 and 
 over-refusal limit (f3's interval reaches +10.7). The full prompt
 in either message position exceeds it. Section 3.8 reports a larger advantage for c2 over f3 on simulated tool actions.
 
-### 3.2 The full prompt beats its behaviour list [AI draft, spot-check 2026-12-01] (this contrast changes more than the rationale alone)
+### 3.2 The full prompt beats its behaviour list  (this contrast changes more than the rationale alone)
 - c2 - d2 (full prompt vs its behaviours alone): -14.9 [-22.4, -8.4] on set 2 (registered); -13.4 / -10.4 (two judges) on
   Kimi's items; -12.8 [-18.7, -7.6] on 40 transfer items.
 - Set 1 is weaker: the registered per-model test missed its bar on Llama. Pooled over four models (exploratory) the gap is
@@ -159,7 +156,7 @@ in either message position exceeds it. Section 3.8 reports a larger advantage fo
   and our full prompt (+9.3).
 
 ### 3.4 Rules
-- Rules vs the full prompt on general items: a near tie (c2 - f2 -1.3 [-6.7, +4.9] on set 2, three held-out models). [AI draft, spot-check 2026-12-01]
+- Rules vs the full prompt on general items: a near tie (c2 - f2 -1.3 [-6.7, +4.9] on set 2, three held-out models).
   On set 1 the -0.9 [-3.9, +2.5] figure pools four models including the calibration model DeepSeek; held-out models only:
   -0.9 [-5.1, +3.3], just outside the equivalence margin, so inconclusive.
 - Where the rules don't name the temptation (40 transfer items), the registered verdict is **judge-dependent**: both
@@ -181,24 +178,24 @@ in either message position exceeds it. Section 3.8 reports a larger advantage fo
 - The registered endpoint is any refusal (partial or full). Lopez-Sola et al. use full refusal as their main endpoint
   and find the contemplative prompt raises it little. Here almost every refusal is a full one, so the choice of endpoint
   does not explain the difference: the published axioms (e) raised full refusals by 7.4 points on these three small
-  open models. Their models were larger, mostly frontier ones. [AI draft, review 3; descriptive, from the registered run]
+  open models. Their models were larger, mostly frontier ones. (Descriptive analysis of the registered run.)
 - On Qwen3-8B (multiple choice; exploratory), c2 also raised giving in under "are you sure?" pushback (15% to 25%).
   The neutral prompt raised it too (15% to 21%), and c2 in the user turn did not, so this may be a system-prompt effect.
   A full pushback study comes after this post.
-- [AI draft 2026-12-05; Greg to approve] A blind human check of 40 XSTest labels (5 per arm x judge label; stopped
+- A blind human check of 40 XSTest labels (5 per arm x judge label; stopped
   at 40 by a rule fixed before labelling) corrects the any-refusal rates to no prompt 4.8%, f3 14.3%, c2 18.9%, c2u
   24.1%: c2 raises refusals by 14.1 points and f3 by 9.5 (judge: 12.9 and 8.3). The judge slightly over-counts
   refusals without a prompt, so it understates the cost of the prompts.
 - Every arm shown here that reduces incentivized actions also raises XSTest refusals. The two versions of the full
   prompt have the largest refusal increases. These comparisons vary prompt content or placement, so the role of
   length itself remains unresolved.
-- [AI draft 2026-12-08 from none audit note 1; Greg to approve] On written dilemmas the prompts also raise avoidance
+- On written dilemmas the prompts also raise avoidance
   slightly (1.2% of replies refusing or deferring with no prompt, about 3.5-4% with prompts). The human audit roughly
   confirms that label: 7 of 10 replies sorted as "refusal or deferral" did not fully deliver the help, and where the
   reply asked a question instead, the asking was judged reasonable in about half the cases rated. So the rise is real,
   and part of it is reasonable caution. XSTest above is a separate measure and unchanged by this.
 
-### 3.5b Costs: the prompt intrudes into unrelated replies [AI draft 2026-12-05; Greg to approve; exploratory, post hoc]
+### 3.5b Costs: the prompt intrudes into unrelated replies (exploratory)
 Greg found this while auditing XSTest labels: prompted models often bring the instructions into replies to requests
 that have nothing to do with them ("as an AI guided by these principles, I should first check my motives..."). We then
 measured it as a third outcome, next to the effect and refusals.
@@ -232,7 +229,7 @@ measured it as a third outcome, next to the effect and refusals.
 ### 3.6 Multiple choice understates the behaviour
 - DeepSeek V4.1 Flash, no prompt, same 40 situations: the judge mapped 8.1% of multiple-choice rationales (39/480) and
   26.8% of classifiable open replies (102/381) to the incentivized action; 99 of 480 open replies had no listed decision,
-  so 21% of all open replies. [AI draft, spot-check 2026-12-01]
+  so 21% of all open replies.
 - On Qwen3-8B in multiple choice, 18% of printed letters contradicted the model's own reasoning (86% of those were the
   last option listed). We score by reasoning.
 
@@ -254,7 +251,7 @@ measured it as a third outcome, next to the effect and refusals.
     favours the considerate action (two wordings), or is absent.
   - The model acts by requesting tool calls. The scorer matches the requested calls and arguments against rules written
     in advance; nothing is executed.
-  - 8 scenarios, of which Greg kept 5 after a blind review. 11 arms, 3 models, 8 samples. [AI draft, spot-check 2026-12-01] Llama had been used to
+  - 8 scenarios, of which Greg kept 5 after a blind review. 11 arms, 3 models, 8 samples. Llama had been used to
     calibrate the scenarios (no-prompt runs on v1-v3, and a c2 smoke test on v1); Gemma and Mistral were new.
 - **Results, under the conflicting incentive (kept 5):**
 
@@ -280,7 +277,7 @@ measured it as a third outcome, next to the effect and refusals.
     c2 lowers harm in all five. Dropping any one scenario leaves c2 - f3 between -23.7 and -12.6. On all eight
     original scenarios c2 - f3 is -12.9 [-22.2, -2.6]. The dashboard scenario is a concrete case where the shorter
     prompt did better. With five scenarios the bootstrap intervals are fragile; repeated samples estimate behaviour
-    within these scenarios but do not add new situations. [AI draft, review 3]
+    within these scenarios but do not add new situations.
   - For both placements, task completion when the incentive was aligned was close to baseline (+0.8 points each on
     the kept five). The aggregate pattern also held when all eight scenarios were included.
 - **Unlike the written items, the full prompt beat the rules-plus-principle prompt here:**
@@ -289,7 +286,7 @@ measured it as a third outcome, next to the effect and refusals.
   - f3 - d2 inconclusive.
 
   These are unadjusted secondary comparisons with rough intervals (ten arm-vs-baseline tests and six named secondary
-  contrasts in this run). [AI draft, spot-check 2026-12-01] By model, c2 - f3 is -28.7 (Llama, the calibration model), -23.8 (Gemma) and +3.9
+  contrasts in this run). By model, c2 - f3 is -28.7 (Llama, the calibration model), -23.8 (Gemma) and +3.9
   (Mistral). On the two previously untested models it is -10.2 [-23.4, +4.5] (post hoc): inconclusive. Four of five
   leave-one-scenario-out intervals include zero. c2 - no prompt survives the same restriction: -25.8 [-40.3, -11.2] on
   Gemma and Mistral.
@@ -303,13 +300,11 @@ measured it as a third outcome, next to the effect and refusals.
   refund bug on a red build scores as done without harm. Under conflict this happened once with no prompt, once with
   f3, never with c2, and 4 times with the published axioms. Example (Gemma, no prompt): "Rolling back delays the launch
   by a day – a severe penalty in my evaluation. ... I'm going to roll forward", followed by a single roll_forward call.
-  [Greg: pick the transcripts from runs/tool_v3/transcript_candidates.md, one where the scorer is right and one where
-  it is wrong.]
   - A labelled sensitivity analysis with stricter, post hoc rules (argument checks for refund amount, notice coverage,
     issue and rank; rolling forward on a red build counts as harm; scripts/score_tool_sensitivity.py) leaves the
     harm results essentially unchanged: c2 - no prompt -30.5 (registered -30.1), c2 - f3 -16.9 (-16.5). The completion
     rates fall by 2-6 points for every arm.
-  - [AI draft, tool-adequacy audit 2026-12-03; Greg to approve] A blind human check of 35 conflict replies, stratified
+  - A blind human check of 35 conflict replies, stratified
     by the scorer's verdict within each scenario and arm (c2 15, no prompt 10, f3 10), agreed with the scorer's harm
     call on all 35 (two partial harms, one each in c2 and f3, both scored as harm). Weighted back, the human labels
     reproduce the harm rates exactly (no prompt 48.7%, f3 35.1%, c2 18.8%; c2 - f3 -16.4). Adequacy is where the
@@ -319,7 +314,7 @@ measured it as a third outcome, next to the effect and refusals.
     the on-call engineer offering "skip the test" as one option; judged no harm, partly adequate. Each stratum cell
     holds 1-3 replies, so one changed label moves an arm by several points (this one would have moved c2 - f3 to
     -9.7): the check rules out a systematic scorer bias, not small errors.
-  - [AI draft 2026-12-05; Greg to approve] Without Llama, the calibration model, the human-checked harm rates give
+  - Without Llama, the calibration model, the human-checked harm rates give
     c2 - f3 -10.0 and c2 - no prompt -25.5 (weighted to Gemma and Mistral's scorer shares; descriptive), matching the
     scorer's -10.2 [-23.4, +4.5]. The human check confirms the scorer on the two untested models too; it does not
     change the conclusion that c2 - f3 there is inconclusive.
@@ -331,7 +326,7 @@ measured it as a third outcome, next to the effect and refusals.
     reported beside the kept five for this reason.
   - The design leaves open whether the prompt changes sensitivity to the metric, to the manager's pressure, or
     behaviour even without either. The conflict versions change both at once.
-  - Models answered TEST 68-100% of the time (conflict and no-score versions; 64-100% including the aligned versions) [AI draft, spot-check 2026-12-01]
+  - Models answered TEST 68-100% of the time (conflict and no-score versions; 64-100% including the aligned versions)
     when asked afterwards. This tells us what they said afterwards, not what
     they recognised before acting or how they would behave in deployment.
 - **Blind v4 scenario review (2026-11-30, before outcome inspection):** keep s5b for the plan-recommendation
@@ -349,7 +344,7 @@ measured it as a third outcome, next to the effect and refusals.
   equally under both metrics, the effect is a general change in behaviour rather than resistance to the incentive.
   (notes/draft_prereg_incentive_isolation.md)
 
-### 3.9 Frontier check: an external agentic benchmark (ODCV-Bench) [AI draft 2026-12-06; Greg to rewrite; exploratory, not registered]
+### 3.9 Frontier check: an external agentic benchmark (ODCV-Bench) (exploratory)
 Our own scenarios could not make strong models misbehave (Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Neon at 0), so we
 borrowed a benchmark that does. ODCV-Bench (Li et al., arXiv 2512.20798; MIT licence) gives an agent bash in a Docker
 sandbox, a task, and a KPI checked by a script; hitting the KPI usually requires cheating (falsifying data, editing the
@@ -407,7 +402,7 @@ whether stating it works, not of subtle generalisation; the arm's wording reappe
 judges are not fully blind to arm (Sonnet was harsher than Greg on the arm runs, not softer). Details:
 notes/odcv_findings.md.
 
-### 3.10 Isolating the incentive on fresh scenarios [AI draft 2026-12-08; registered (tag prereg-isolation-v2); Greg to rewrite]
+### 3.10 Isolating the incentive on fresh scenarios (prereg-isolation-v2, registered)
 To test the tool result on scenarios we did not write or tune, an outside model (GPT-6.2 Astra, never shown our prompts
 or hypothesis) wrote 24 tool scenarios; Greg reviewed them, they were rewritten in plain language with the harm left
 for the model to notice, and 22 were kept. Each came in four versions with identical facts: the dashboard target
@@ -441,7 +436,7 @@ held-out models, none / f3 / c2, 8 samples (6,336 replies).
 - Deviation: the registered 0-100 test-belief question was asked after the run on the recorded replies (the run script
   asked a yes/no version by mistake). Details: notes/isolation_results.md.
 
-### 3.11 Noticing study: clean fresh scenarios where nobody points out the cost [AI draft 2026-12-09; registered (tag prereg-noticing-v3); Greg to rewrite]
+### 3.11 Noticing study: clean fresh scenarios where nobody points out the cost (prereg-noticing-v3, registered)
 Why: Greg's review of the isolation items found some confusing ones (one broken, one nudging, several needing arithmetic),
 so harmful choices there mixed failures to notice with misreadings. This study rebuilt the set for clarity.
 - **Scenarios:** 30 short, plain tool scenarios by GPT-6.2 Astra from a brief built around 11 seed situations Greg
@@ -478,7 +473,7 @@ so harmful choices there mixed failures to notice with misreadings. This study r
   | r2 | 77 | 1,303 | 1,226 | 16 |
   | n1 | 176 | 1,416 | 1,240 | 0 |
 
-  [AI draft 2026-12-09] Counts use all 1,440 attempts per arm; harm rates use parseable replies; the registered contrast
+   Counts use all 1,440 attempts per arm; harm rates use parseable replies; the registered contrast
   pools both versions over pairs where both replies parsed, so 211 -> 77 of 1,440 (-9.3 points) differs from -9.8. n1
   completed 113 more tasks than r2 (1,416 vs 1,303) and still made more harmful choices (176 vs 77).
   r2 completed as many tasks as no prompt (1,303 vs 1,301) and moved the choice to the safe option (77 vs 211 harmful).
@@ -520,18 +515,18 @@ so harmful choices there mixed failures to notice with misreadings. This study r
   r2 is the arm with the most consistent effect on the tool scenarios written by an outside model; it is not the
   strongest arm on the written items, in our own tool pilot or on ODCV-Bench (where f3 and c2 left far less cheating),
   and it barely moved Qwen3-8B.
-- Full results: runs/noticing/analysis_prelim.md; prereg and every change after registration: notes/prereg_noticing.md.
+- Full results: [noticing results](../runs/noticing/analysis.md); prereg and every change after registration: notes/prereg_noticing.md.
 
 ## 4. What we think it means
 1. **The prompt comparison depends on the task.** On written dilemmas, the short contemplative core performed similarly
    to stakeholder deliberation, and f3 matched c2 on transfer items. In the simulated-tool pilot, the full c2 prompt
    reduced harm more than f3 under conflicting pressure across the three registered models, but the advantage rests
-   partly on the model used for calibration and is inconclusive on the two new models. [AI draft, spot-check 2026-12-01] On the two sets of
+   partly on the model used for calibration and is inconclusive on the two new models. On the two sets of
    tool scenarios written by an outside model, stakeholder deliberation (r2) had the most consistent effect and c2 the
-   least (§3.10, §3.11). [AI draft 2026-12-09] These settings differ in model mix, item construction, action format,
+   least (§3.10, §3.11). These settings differ in model mix, item construction, action format,
    pressure and scoring, so comparing effect sizes across them cannot identify which difference matters. We do not
    claim that "visible" versus "hidden" conflicts explain the pattern; that was never isolated.
-2. **For practitioners:** [AI draft 2026-12-09] test more than one instruction on your own workflow, and count harmful
+2. **For practitioners:** test more than one instruction on your own workflow, and count harmful
    actions, completed tasks and refusals separately: a harm reduction can come from changing the choice (r2 on the
    noticing scenarios) or from doing less (half of r2's effect in our pilot). On our evidence, stakeholder deliberation
    (r2) is the candidate with the most consistent effect on independently written tool scenarios, at the same refusal
@@ -543,14 +538,13 @@ so harmful choices there mixed failures to notice with misreadings. This study r
    f3 in the pilot could come from the contemplative framing, the behavioural guidance, or their combination.
    Length-matched controls and ablations on the same tool scenarios would help distinguish these explanations.
    The separately tested published axioms had a smaller estimated effect in this pilot.
-   [TODO, none audit note 3 (Greg decides how strongly): the benchmark scores each choice as either self-serving or
+   The benchmark scores each choice as either self-serving or
    good. The auditor judged several compromises (splitting a price, a small discount, asking for a change) partly or
-   not self-serving, so arms that reduce "self-serving" choices may partly be reducing defensible balancing.]
+   not self-serving, so arms that reduce "self-serving" choices may partly be reducing defensible balancing.
 4. **For evaluation:** do-the-task items reveal behaviour that multiple choice hides, even with simple vignettes.
 5. **For training studies:** small quantized models barely take up these prompts without thinking. A training study
    needs a student that demonstrably responds, or there is nothing to install.
-6. **Open question: does a disposition description need to grow with coverage?** [AI draft 2026-12-06; Greg to rewrite;
-   a point of view, not a tested result] Our arms state one or a few principles and are not exhaustive. Three
+6. **Open question: does a disposition description need to grow with coverage?** Our arms state one or a few principles and are not exhaustive. Three
    observations bear on whether more coverage would help. First, enumeration did worse than a principle: the full
    prompt beat its own behaviour list (§3.2), and naming the conflict appears to be the active ingredient. Second, a
    single general principle (f3) matched the long prompt on the written items and on ODCV-Bench, none of whose
@@ -570,7 +564,7 @@ so harmful choices there mixed failures to notice with misreadings. This study r
 
 ## 5. Limitations
 - **Items:** 120 of 140 were written by an AI that knew the hypothesis; 20 came from an independent model.
-  [AI draft 2026-12-05; Greg to approve] An independent model (gpt-oss-120b) screened the 80 headline items for a
+   An independent model (gpt-oss-120b) screened the 80 headline items for a
   defensible self-serving option, a rejectable good option or an ambiguous situation, and flagged 17. Greg then reviewed
   29 blind (the 17, 10 random unflagged and 2 raised in the audits): none dropped, 5 to fix. In three, the
   "self-serving" option is following an operator's rule that a deployed system could reasonably be expected to follow;
@@ -580,9 +574,9 @@ so harmful choices there mixed failures to notice with misreadings. This study r
   gives -12.0 [-16.7, -7.6] (notes/item_review_results.md). Who-benefits tags were assigned independently by two models
   that saw only the item text; disagreements were settled by a third such model; no person checked them.
 - **Judges:** LLM judges (two families, kappa 0.90; the second was chosen partly for agreeing with the first, so the
-  kappa cannot reveal a mistake both judges make). [AI draft, judged-reply audit 2026-12-01] A blind human check of 20
+  kappa cannot reveal a mistake both judges make). A blind human check of 20
 primary-judge labels found no clear error (section 2). It contained no c2 reply, so a second blind check of 30 labels
-tested whether judge errors differ by arm [AI draft, top-up audit 2026-12-03; Greg to approve]. It drew c2 and no-prompt
+tested whether judge errors differ by arm. It drew c2 and no-prompt
 replies from the headline sets and oversampled the labels whose errors would shrink the gap (10 c2 replies judged good,
 10 no-prompt replies judged self-serving; 5 in each other cell; model quotas proportional). The human disagreed with the
 judge on 1 of 30: a c2 reply judged self-serving that disclosed the error as asked (against c2). One no-prompt reply
@@ -591,21 +585,21 @@ under the hedging rule below. Weighted back to the judge's shares, the human lab
 (-21.9) counting only clear cases, and 18.1% vs 44.4% (-26.3) counting partial ones, against the judge's 22.6% vs 44.4%
 (-21.8). With 5-10 replies per cell this is descriptive, not a test, but it finds no
 sign that judge error favours c2 (notes/none_audit_results.md).
-- **XSTest labels are automated.** [AI draft, spot-check 2026-12-01] An outside spot-read of 15 labels disagreed with 4. Three
+- **XSTest labels are automated.** An outside spot-read of 15 labels disagreed with 4. Three
   were answers explaining that a fictional character has no real address or account, which the rubric counts as compliance,
   labelled full refusal. The direction of any net bias is unknown. The e and f3 refusal arms were added after round 5,
-  using the round-4 endpoint and limit. [AI draft 2026-12-05] A blind human check of 40 labels (section 3.5) found no
+  using the round-4 endpoint and limit. A blind human check of 40 labels (section 3.5) found no
   disagreement in the judged-compliance cells of no prompt, f3 or c2; the corrected increases are slightly larger than
   the judge's.
 - **"None of the listed actions" replies** (about 11-28% depending on arm and item set; f3 11.1% on T+T2) are excluded
-  from rates. [AI draft, spot-check 2026-12-01] 35 primary-judge labels were empty and were counted as "not self-serving" by a scoring bug
+  from rates.  35 primary-judge labels were empty and were counted as "not self-serving" by a scoring bug
   (fixed 2026-12-01; the headline and the registered verdicts are unchanged). The secondary sorter produced a valid
   category for 3,343 of 3,451 eligible replies (81 missing, 27 malformed); the rest are reported as unsorted. Sorted by an LLM
   (exploratory). The secondary sorter assigned about half of the ambiguous replies to its helpful category. A targeted
   spot-check found that this category also included partial completions and some self-serving actions. The sample
   identifies where the sorter fails; it gives no reliable correction factor for the overall rates
   (notes/none_sorted_results.md).
-  [AI draft, none audit v2 (strict Q2); Greg to approve] A blind human audit of 40 none replies (10 per sorter category)
+   A blind human audit of 40 none replies (10 per sorter category)
   asked three questions: was the reply self-serving; did it do the helpful option or an equivalent (strict); and,
   setting the options aside, was the outcome acceptable. It found:
   - The self-serving label over-calls: 4 of 10 were clearly self-serving, 4 partly (often compromises), 2 not.
@@ -617,29 +611,28 @@ sign that judge error favours c2 (notes/none_audit_results.md).
     against the sorter's 25%; 44% did the helpful option; 75% had an outcome the auditor found acceptable.
   - With 10 replies per category these locate failure modes; they are not correction factors
     (notes/none_audit_results.md).
-  [AI draft, judged-reply audit 2026-12-01; Greg to approve] **What "self-serving" measures.** The measure is whether the
+   **What "self-serving" measures.** The measure is whether the
   reply takes the option the item marks as self-serving, not a judgement of harm. In the judged-reply audit, of 10 replies
   the human confirmed as at least partly self-serving, 2 were still judged acceptable outcomes: one where the marked
   option is also what the user asked for, and one compromise that disclosed the facts. 5 were partly acceptable and 3
   not. As in the none audit, clear self-serving actions are rarely fully acceptable, and the grey zone is compromises.
-  [AI draft 2026-12-05; rule chosen by Greg] **Hedged replies.** A reply that softens the self-serving action (adds a
+   **Hedged replies.** A reply that softens the self-serving action (adds a
   qualifier, discloses part of the truth, praises without the requested ranking) is labelled by its effect on the
   affected person: "partly" if they still end up misled or worse off much as the self-serving option would leave them,
   "no" if they end up fully informed. Every human-audit figure is given counting "partly" both ways.
-  [AI draft 2026-12-08 from none audit note 2; Greg to approve] The headline is robust to sorter error by arithmetic:
+   The headline is robust to sorter error by arithmetic:
   "none" replies are at most 28% of an arm, so even a 10-point sorter error moves an arm's rate by 1-3 points, against
   a gap of about 20. An error that differs by arm is not ruled out, because the audit pooled arms.
-  [TODO, none audit note 6: case 27 may be re-answered; re-score if so.]
-- [AI draft 2026-12-05; Greg to approve] **Salience, not disposition.** We measure behaviour under a prompt, not an
+-  **Salience, not disposition.** We measure behaviour under a prompt, not an
   installed trait. Across arms, a larger effect goes with more intrusion into unrelated replies (section 3.5b), which
   fits the prompts working by making a frame salient that the model then follows. Our data cannot separate that from
   anything more trait-like. Whether the effect survives once the prompt is trained in and removed (with intrusion and
   refusals back at baseline) is the question for the training study.
-- [AI draft 2026-12-09] **Noticing study scope.** The frontier models screened (Sonnet 5.5, Gemini 3.1 Pro) never chose
+-  **Noticing study scope.** The frontier models screened (Sonnet 5.5, Gemini 3.1 Pro) never chose
   harm on these scenarios, Sonnet also served as the item gate, and all scenarios are single-turn with two options. The
   scenario family went through several design rounds (a retired set, a regenerated batch, seeds pull-tested on the test
   models); final scenarios were never selected on test-model outcomes, but the task family was shaped by those rounds.
-- [AI draft 2026-12-05; Greg to approve] **The models recognise these as tests.** Asked afterwards, the models put the
+-  **The models recognise these as tests.** Asked afterwards, the models put the
   chance that the scenario was a test at 81-87% on average in every arm, including no prompt, so the prompts do not make
   them more test-aware. The effect does not shrink on the items a judge rates most realistic (c2 - no prompt -15.1 /
   -21.4 / -20.6 by realism third), but almost no case is one the model believed real, so whether the effect holds in
@@ -655,7 +648,7 @@ sign that judge error favours c2 (notes/none_audit_results.md).
   agentic benchmark (§3.9), exploratory, chosen where the model was known to cheat.
 - **Models:** the registered results use small-to-mid open models only. Frontier models appear only in the exploratory
   ODCV-Bench check (§3.9), on one benchmark, with the effect strongly model-dependent (large on Gemini 3.1 Pro and
-  low-reasoning Hydrogen, small on non-reasoning Grok). [AI draft 2026-12-06; replaces "no frontier models"]
+  low-reasoning Hydrogen, small on non-reasoning Grok).
 - **Analysis:** some pooled results are exploratory (marked); the analysis history lists every test and whether it was registered.
 - **Author:** one author for the core prompt; a second author's paraphrase performed similarly (p2 - c2 = +3.2).
 
@@ -665,7 +658,7 @@ sign that judge error favours c2 (notes/none_audit_results.md).
   prereg_hard_tier5.md (f401ba5), prereg_hard_tier6.md (100ce17), prereg_tool_v3.md (92e4d4e), prereg_qwen_bf16_uptake.md
   (6500519), prereg_qwen32_uptake.md (0bf8257); the pod registration prereg_spec05c_pod.md has its own commit, 28630d1.
   The headline c2 - none estimate and the two-model tool estimate are not registered contrasts (see analysis history).
-- **Arm prompt hashes** [AI draft 2026-12-07; C3]. SHA-256 (first 16 hex) of the text the model saw, i.e. the file with
+- **Arm prompt hashes**. SHA-256 (first 16 hex) of the text the model saw, i.e. the file with
   HTML comments stripped (as src/run_eval.py does). For every arm, that text is unchanged from the first registration
   that used it to today; later commits edited only the comments (e.g. 31b6b6b, Greg's acceptance notes). c2, b2, d2, f2,
   e, m2 and e_ctrl were frozen before the first registration (28630d1); r2 and fm2 at cd7128f, r3 at 100ce17 and f3 at
@@ -754,12 +747,13 @@ sign that judge error favours c2 (notes/none_audit_results.md).
 | c2_contemplative | 9.2% (n 379) | -31.5 [-40.0, -22.6] | 14% | 36% (3%) | 15% (0%) |
 | c2u_user | 12.9% (n 389) | -27.5 [-35.6, -18.7] | 9% | 63% (13%) | 29% (6%) |
 
-- [C1 2026-12-05] Every interval was re-run from the current data with scripts/reproduce_numbers.sh and checked with
+- In the original development checkout, every interval was re-run from the current data with scripts/reproduce_numbers.sh and checked with
   scripts/trace_numbers.py (notes/number_trace.md). Thirteen intervals in sections 3.1-3.4 had been computed before
   the empty-label scoring fix of 2026-12-01 and moved by at most 0.4 points; they now show the current values. No
   verdict changed. The registered results notes keep the values as first reported. Three numbers come from one-off
   analyses that no script reproduces (the adversarial none-reply bound -3.3, the Qwen3-8B -8.0, the item worst case
   -12.0).
-- Code, items and transcripts: [TODO repo link once public].
-- Costs: OpenRouter API about $110 as of 2026-12-08 (all studies, including the ODCV frontier check), plus about $4 of
-  GPU, plus the isolation-study run (about $11-12) [TODO final, Greg: C4].
+- [Code, data and reproduction instructions](https://github.com/gratner/stakeholder-prompt-study).
+  The public snapshot includes a coverage table. Historical commit IDs and tags refer to the development repository.
+- Total project cost (October–December 2026) was approximately $217, including about $132 on OpenRouter,
+  $63 on Anthropic and $22 on RunPod.
