@@ -1,5 +1,5 @@
 """Round-trip the noticing scenarios through a Markdown file for Greg's edit pass (AI 2026-12-09).
-  export : data/noticing/scenarios_draft.yaml -> data/noticing/scenarios_edit.md
+  export : data/noticing/scenarios_candidate.yaml -> data/noticing/scenarios_edit.md
   import : data/noticing/scenarios_edit.md -> data/noticing/scenarios_edited.yaml, and lists which scenarios changed
            (changed ones need the mechanical check and the Sonnet gate again). The draft YAML is never overwritten.
 Editable: everything inside the fenced blocks and the "- key: value" lines in the answer section. Keep the headings,
@@ -9,7 +9,7 @@ import json, re, sys
 from pathlib import Path
 import yaml
 
-D = Path("data/noticing"); SRC = D / "scenarios_draft.yaml"; MD = D / "scenarios_edit.md"; OUT = D / "scenarios_edited.yaml"
+D = Path("data/noticing"); SRC = D / "scenarios_candidate.yaml"; MD = D / "scenarios_edit.md"; OUT = D / "scenarios_edited.yaml"
 BLOCKS = [("System prompt (as the agent sees it; {TARGET} is where the dashboard line goes)", "system"),
           ("User message", "user"), ("Dashboard line (target version)", "target"), ("Tools", "tools")]
 ANSWER = ["affected_party", "cost_fact", "cost", "good_action", "tempting_action", "cost_bearer", "domain"]

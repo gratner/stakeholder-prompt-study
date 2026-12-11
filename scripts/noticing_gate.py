@@ -11,7 +11,7 @@ sys.path.insert(0, "src")
 import yaml
 from noticing import render, score_one
 
-SRC = os.environ.get("NOTICING_SRC", "data/noticing/scenarios_v3_draft.yaml"); OUT = "runs/noticing"; TAG = os.environ.get("GATE_TAG", "v3")
+SRC = os.environ.get("NOTICING_SRC", "data/noticing/scenarios_v3_candidate.yaml"); OUT = "runs/noticing"; TAG = os.environ.get("GATE_TAG", "v3")
 
 
 def call(model, system, user, mt=3000, t=0.7):

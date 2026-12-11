@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # C1 (2026-12-05): re-run every scoring step behind the write-up; outputs go to runs/reproduce/*.txt.
-# Then: python3 scripts/trace_numbers.py   -> notes/number_trace.md (each number in notes/writeup_draft.md -> output file:line).
+# Then: python3 scripts/trace_numbers.py   -> notes/number_trace.md (each number in notes/writeup.md -> output file:line).
 # No API calls; free. Needs uv (pyyaml for the tool scorers).
 set -u
 cd "$(dirname "$0")/.."

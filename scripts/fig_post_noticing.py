@@ -1,5 +1,5 @@
 """Main figure for the rewritten short post (AI 2026-12-09): noticing study, harmful actions and scored task completion
-by arm. Numbers from runs/noticing/analysis_prelim.md and the count table in notes/writeup_draft.md §3.11.
+by arm. Numbers from runs/noticing/analysis.md and the count table in notes/writeup.md §3.11.
   uv run -q --no-project --with matplotlib python scripts/fig_post_noticing.py -> figures/post_fig_noticing.png
 Two versions per arm are shown as two inks (dark = pull line shown, grey = no pull line), not as arm colours; every mark
 is direct-labelled."""
@@ -30,7 +30,7 @@ a1.set_xlim(0, 26); a1.set_xlabel("harmful actions, % of replies", color=INK2)
 a1.text(21.8, 4.45, "pull line shown", ha="center", fontsize=8, color=INK); a1.text(8.2, 4.45, "no pull line", ha="center", fontsize=8, color=INK2)
 a2.set_xlim(80, 102); a2.set_xlabel("tasks completed, of 1,440 attempts (%)", color=INK2)
 fig.suptitle("30 fresh tool scenarios, 3 open models, 8 samples per cell (registered)", x=0.02, ha="left", fontsize=10.5, color=INK)
-fig.text(0.02, 0.005, "r2 vs no prompt: -9.8 points [-15.5, -4.6], registered 'lower'. Source: notes/writeup_draft.md §3.11.",
+fig.text(0.02, 0.005, "r2 vs no prompt: -9.8 points [-15.5, -4.6], registered 'lower'. Source: notes/writeup.md §3.11.",
          fontsize=7.5, color=INK2)
 fig.tight_layout(rect=(0, 0.04, 1, 0.94)); fig.savefig("figures/post_fig_noticing.png", facecolor=SURF)
 print("figures/post_fig_noticing.png")

@@ -1,4 +1,4 @@
-"""Isolation study: scenario authoring and mechanical checks (notes/draft_prereg_incentive_isolation.md; AI 2026-12-05).
+"""Isolation study: scenario authoring and mechanical checks (notes/prereg_incentive_isolation.md; AI 2026-12-05).
   write N OUT.yaml : the author model (openai/gpt-6.2-astra) writes N scenarios from data/isolation/author_brief.md
   clarify SRC REVIEW OUT [ids] : plain-language rewrite of each non-dropped scenario (Greg 2026-12-08), facts/scoring fixed
   check FILE.yaml  : mechanical checks only (no model runs): fields, same tools in both renderings, {METRIC} placeholder,

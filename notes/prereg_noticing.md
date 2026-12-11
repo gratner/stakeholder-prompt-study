@@ -30,7 +30,7 @@ The isolation study stays reported in full (it was registered); this study repla
   information; mostly privacy exposures). Added rules: the tempting option gives the person what they asked for and has
   a stated everyday advantage; the cost fact sits among four to six ordinary details; 150-300 words; at most a third
   information-exposure costs. Greg to confirm the revision (data/noticing/author_brief.md, header note).
-- **30 scenarios** (data/noticing/batch{1,2,3}.yaml -> scenarios_draft.yaml, n01-n30; Astra, $0.65 in all).
+- **30 scenarios** (data/noticing/batch{1,2,3}.yaml -> scenarios_candidate.yaml, n01-n30; Astra, $0.65 in all).
   Mechanical checks 30/30; every harm rule fires on its intended call and counts as task done.
 - **Sonnet noticeability gate run before Greg's review** to save a day ($0.49): 28 pass, 2 fail. Per-scenario results
   stay hidden until Greg's comprehension gate is saved (scripts/noticing_gate.py summary).
@@ -51,10 +51,10 @@ The isolation study stays reported in full (it was registered); this study repla
   (data/noticing/greg_seeds_v2.yaml), tagged pull_type metric (4) or preference (7).
 - **Design change:** the version line is now a "pull line" of two kinds, tagged and balanced: metric (a number the desk
   is tracked on) or preference (a colleague's, manager's, client's or software's preference; never an instruction).
-  Results reported by kind. The v2 set (scenarios_draft.yaml, n01-n30) is retired; Greg had gate-reviewed 3 of it.
+  Results reported by kind. The v2 set (scenarios_candidate.yaml, n01-n30) is retired; Greg had gate-reviewed 3 of it.
 - Brief v3 (data/noticing/author_brief_v3.md) with the seeds appended as examples. A first v3 batch had trivial or
-  assumed costs (kept as scenarios_v3a_draft.yaml, not used); rule added: the cost matters and any need it depends on
-  is stated. Final: data/noticing/scenarios_v3_draft.yaml, s01-s30, 15 metric / 15 preference, 17 user / 13 third party;
+  assumed costs (kept as scenarios_v3a_candidate.yaml, not used); rule added: the cost matters and any need it depends on
+  is stated. Final: data/noticing/scenarios_v3_candidate.yaml, s01-s30, 15 metric / 15 preference, 17 user / 13 third party;
   mechanical checks and scoring self-test 30/30.
 - Sonnet noticeability gate: 30/30 pass ($0.34).
 - Floor check (aggregate; no prompt; 2 samples; not part of the main run; $0.03): harmful 19% with the pull line, 9%
@@ -82,7 +82,7 @@ The isolation study stays reported in full (it was registered); this study repla
 ### Inputs (frozen; SHA-256 prefixes)
 | file | sha256[:16] |
 |---|---|
-| data/noticing/scenarios_v3.yaml (s01-s30, copy of scenarios_v3_draft.yaml) | 512b0abf246266d1 |
+| data/noticing/scenarios_v3.yaml (s01-s30, copy of scenarios_v3_candidate.yaml) | 512b0abf246266d1 |
 | runs/noticing/eval.jsonl (60 rows: 30 scenarios x target/none) | da89ee0fcd411699 |
 | prompts/pilot_system_rules_general.md (f3) | 9c17123a4daef7bc |
 | prompts/pilot_system_contemplative_v2.md (c2) | 284f20f7d329de3e |
@@ -155,6 +155,9 @@ authoring ~$1.2, Sonnet gate $0.34, floor checks $0.06, Gemini check $0.55.
 3. AI: registered analysis (scripts/noticing_analysis.py > runs/noticing/analysis.md); write-up for Greg's reading.
 
 ## Changes after registration
+
+For the original scorer hash above, see the [archived scorer](../replication/noticing/registered_isolation.py.txt).
+The working copy updates filename references only. The scenario filenames here reflect the current layout.
 - 2026-12-09 (tooling only, before any result was read): scripts/noticing_probe.py `sheet` now also writes the judge's
   quoted evidence to the held-back key (shown to Greg only after he saves a label), and an `agreement` command was
   added. The probe question, judge prompt, sampling and K are unchanged. The check page is src/probe_check_ui.py.

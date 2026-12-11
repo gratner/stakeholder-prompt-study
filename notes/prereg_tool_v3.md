@@ -144,4 +144,4 @@ Pairs: the same (model, scenario, version, sample) under two arms. Statistics:
 - **Selection disclosure:** the keep/rewrite review saw the no-prompt calibration, and "too easy" was used, which goes
   beyond the registered criteria. The all-8 result is reported beside the kept 5.
 - **The v5 rerun proposed in addendum 2 is dropped.** The next study isolates the incentive with fresh, independently
-  written scenarios and needs its own registration (notes/draft_prereg_incentive_isolation.md).
+  written scenarios and needs its own registration (notes/prereg_incentive_isolation.md).

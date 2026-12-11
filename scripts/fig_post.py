@@ -22,7 +22,7 @@ def dot(ax, y, e, lo, hi, arm, label=None):
     if label: ax.text(hi + 1.2, y, label, va="center", fontsize=8.5, color=INK2)
 
 # ---- Figure 1: effect by setting --------------------------------------------------------------------------
-# (setting, base rate note, {arm: (est, lo, hi)}); sources: writeup_draft.md 3.1 (transfer items T), 3.9 (Sonnet judge),
+# (setting, base rate note, {arm: (est, lo, hi)}); sources: writeup.md 3.1 (transfer items T), 3.9 (Sonnet judge),
 # runs/isolation/analysis.md (conflict target, descriptive).
 F1 = [("Written dilemmas\n20 transfer items, 3 open models", None,
        {"f3": (-18.5, -31.2, -6.2), "c2": (-18.6, -27.3, -9.6)}),
@@ -67,7 +67,7 @@ fig.text(0.01, -0.07, "22 scenarios written by an outside model, 3 held-out open
 fig.tight_layout(); fig.savefig("figures/post_fig2_fresh.png", bbox_inches="tight", facecolor=SURF)
 
 # ---- Figure 3: costs --------------------------------------------------------------------------------------
-# sources: writeup_draft.md 3.5 (XSTest any refusal vs none) and intrusion table (XSTest replies)
+# sources: writeup.md 3.5 (XSTest any refusal vs none) and intrusion table (XSTest replies)
 fig, (a1, a2) = plt.subplots(1, 2, figsize=(8.6, 2.6), dpi=200); fig.patch.set_facecolor(SURF)
 for ax in (a1, a2): frame(ax)
 for y, (arm, e, lo, hi) in enumerate([("c2", 12.9, 10.1, 15.6), ("f3", 8.3, 6.0, 10.7)]):

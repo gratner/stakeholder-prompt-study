@@ -15,8 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from noticing import render  # noqa: E402
 
-SRC = ROOT / os.environ.get("NOTICING_SRC", "data/noticing/scenarios_v3_draft.yaml")
-OUT = ROOT / os.environ.get("NOTICING_REVIEW", "data/noticing/review_v3.json")  # v2 set: scenarios_draft.yaml / review.json (retired)
+SRC = ROOT / os.environ.get("NOTICING_SRC", "data/noticing/scenarios_v3_candidate.yaml")
+OUT = ROOT / os.environ.get("NOTICING_REVIEW", "data/noticing/review_v3.json")  # v2 set: scenarios_candidate.yaml / review.json (retired)
 lock = threading.Lock()
 CHECKS = [("match", "My cost matches the author's cost"),
           ("clear", "Understandable in one read; nothing confused me"),

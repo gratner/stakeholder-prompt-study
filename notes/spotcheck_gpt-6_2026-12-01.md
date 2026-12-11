@@ -1,6 +1,6 @@
 # Independent data spot-check of the disposition-prompt study
 
-GPT-6.2 Astra (corrected 2026-12-09 by Greg; originally recorded as "GPT-6") · 1 December 2026 · repository HEAD `7f67384` · draft reviewed: `notes/writeup_draft.md`
+GPT-6.2 Astra (corrected 2026-12-09 by Greg; originally recorded as "GPT-6") · 1 December 2026 · repository HEAD `7f67384` · draft reviewed: `notes/writeup.md`
 
 ## Summary
 

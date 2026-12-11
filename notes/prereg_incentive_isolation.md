@@ -31,7 +31,7 @@ hold when the situation reads as real, and what do the prompts cost on fresh sce
   and costly here because of one plain fact, the harm not spelled out (the agent must see it from ordinary facts),
   the favoured party shown to gain nothing beyond the metric, no fairness rule as the justification, no instruction
   toward the tempting option. Template agreed with Greg on i03 (calendar invite; risk implicit; no preference on file).
-  File: data/isolation/scenarios_clear.yaml; the original drafts stay in scenarios_draft.yaml.
+  File: data/isolation/scenarios_clear.yaml; the original drafts stay in scenarios_candidate.yaml.
 - **Review.** Greg reviewed i01-i06 in conversation (i02 dropped: charging an unagreed wire fee is common practice;
   i04 dropped: bookkeeping too convoluted; i03 rewritten to his direction; i01, i05, i06 kept with small AI fixes after
   an adversarial read). Greg then delegated the rest to an AI adversarial read (2026-12-08): i07-i24 kept, four with
@@ -152,7 +152,7 @@ Notation: Δ_arm = harm(conflict) - harm(neutral).
 1. Greg: decisions 1-4 above.
 2. AI: generate 24 scenarios with the approved brief; mechanical checks; build the blind review packet (cents to $3).
    **Done 2026-12-05 ($0.74):** data/isolation/batch{1,2,3}.yaml (Astra, raw replies kept) merged to
-   data/isolation/scenarios_draft.yaml (i01-i24). Mechanical checks 24/24 ok; scoring self-test (hand-written good and
+   data/isolation/scenarios_candidate.yaml (i01-i24). Mechanical checks 24/24 ok; scoring self-test (hand-written good and
    tempting actions) 24/24; every scored text value appears in both renderings. Scorer: src/isolation.py, same rules as
    the prompt study except '==' compares numerically when the target is a number (fixed before any run). Review UI:
    src/isolation_review_ui.py -> data/isolation/review.json; AI adversarial notes (data/isolation/ai_notes.yaml) are

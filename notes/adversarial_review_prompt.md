@@ -32,10 +32,10 @@ the noticing study).
 
 ## Read these first
 1. `CLAUDE.md`, then `docs/PLAN_2026-11-29.md` (plan, what can and cannot be claimed).
-2. `notes/writeup_draft.md`, the long report. Especially §3.1, §3.3, §3.5, §3.8, §3.9, §3.10, §3.11, §4, §5.
-3. `notes/post_short_draft.md`, the short post (predates §3.11; see its STATUS comment).
+2. `notes/writeup.md`, the long report. Especially §3.1, §3.3, §3.5, §3.8, §3.9, §3.10, §3.11, §4, §5.
+3. `notes/post_short.md`, the short post (predates §3.11; see its STATUS comment).
 4. `notes/prereg_noticing.md`, the noticing study's pre-registration, including "Changes after registration".
-5. `notes/isolation_results.md` and `notes/draft_prereg_incentive_isolation.md` (isolation study).
+5. `notes/isolation_results.md` and `notes/prereg_incentive_isolation.md` (isolation study).
 6. `notes/odcv_findings.md` (frontier benchmark).
 7. `notes/analysis_history.md` (every round, registered or not) and `LOG.md` (what happened, in order).
 8. Data and scripts: `runs/noticing/` (main run `*/ntc_*.jsonl`, `analysis_prelim.md`, probe files),
@@ -84,7 +84,7 @@ Greg's instruction: show the best-supported finding, not the most flattering one
   exclusions. Re-run `scripts/noticing_analysis.py` and confirm the numbers in §3.11.
 
 **Earlier claims still in the post**
-- Trace every number in the TL;DR of `notes/post_short_draft.md` to a source file. Flag any that do not match.
+- Trace every number in the TL;DR of `notes/post_short.md` to a source file. Flag any that do not match.
 - ODCV: exploratory, one model with a large effect, the newest models barely cheat, a non-reasoning model barely moved.
   Is it fair to present it as "frontier evidence"?
 - Every model believes these are tests (85%; 40/40 frontier runs). How should that bound every claim?

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Isolation study run (notes/draft_prereg_incentive_isolation.md, registered at tag prereg-isolation-v2):
+# Isolation study run (notes/prereg_incentive_isolation.md, registered at tag prereg-isolation-v2):
 # 3 arms x 3 held-out models x 88 scenario versions x 8 samples, then the P(test) follow-up. Reruns resume.
 #   source scripts/load_env.sh && bash scripts/run_isolation.sh
 set -uo pipefail

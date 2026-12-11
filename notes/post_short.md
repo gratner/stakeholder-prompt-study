@@ -198,6 +198,6 @@ the model and the decision fixed and vary how clearly the task spells out the co
   shaped by those rounds.
 - **Many instructions tested over the project** (about 16 conditions). r2 was named in this study's registration before
   the data, but it became interesting after an exploratory run, so the cross-study ranking is not itself registered.
-- Full report with every table, audit and deviation from the registrations: https://github.com/gratner/stakeholder-prompt-study/blob/main/notes/writeup_draft.md. Code, scenarios and
+- Full report with every table, audit and deviation from the registrations: https://github.com/gratner/stakeholder-prompt-study/blob/main/notes/writeup.md. Code, scenarios and
   pre-registrations: https://github.com/gratner/stakeholder-prompt-study. Cost of the whole project (Oct-Dec 2026): about $195 in API calls (OpenRouter $132, Anthropic $63) and $22 of
   GPU (RunPod), about $217 in all.

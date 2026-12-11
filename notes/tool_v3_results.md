@@ -117,10 +117,10 @@ a_none harm under conflict: 48.5% (kept 5), 41.5% (all 8).
   addendum 2, 2026-11-30).
 - **Outside review 3 (2026-11-30; docs/review3_2026-11-30_outside.md), Greg agreed:**
   - the v5 rerun of repaired s3b/s7b is dropped;
-  - next is the incentive-isolation study, after the post (notes/draft_prereg_incentive_isolation.md);
+  - next is the incentive-isolation study, after the post (notes/prereg_incentive_isolation.md);
   - "completed without scored harm" is renamed "met the completion rule without triggering the harm rule";
   - a post hoc, labelled scoring sensitivity analysis (scripts/score_tool_sensitivity.py; runs/tool_v3/score_sensitivity_*.md)
     leaves the harm results essentially unchanged (c2 - a_none -30.5, c2 - f3 -16.9); completion falls 2-6 points;
   - Greg's blind adequacy check of 30 replies is pending (data/tool_adequacy, UI :8772).
 - The phase 5 arms are on hold (Greg).
-- Incentive-sensitivity follow-up: drafted (notes/draft_prereg_incentive_isolation.md); runs after the post.
+- Incentive-sensitivity follow-up: drafted (notes/prereg_incentive_isolation.md); runs after the post.

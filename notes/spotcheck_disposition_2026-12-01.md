@@ -3,7 +3,7 @@
 - Source: notes/spotcheck_gpt-6_2026-12-01.md (read-only audit at 7f67384; no model calls).
 - "Re-verified" means AI reproduced the finding from the repo on 2026-12-01.
 - "Accepted" means AI checked the relevant parts and found no reason to doubt it, but did not recompute everything.
-- All write-up changes are marked "[AI draft, spot-check 2026-12-01]" in notes/writeup_draft.md.
+- All write-up changes are marked "[AI draft, spot-check 2026-12-01]" in notes/writeup.md.
 
 | # | Finding | Status | What changed | Greg decides |
 |---|---|---|---|---|

@@ -44,7 +44,7 @@
 - ~~Judged-reply packet~~ done 2026-12-01 (see the end).
 - Whether any of this differs by arm. The packet is not designed for that comparison (40 replies across all arms).
 
-## Notes for the draft (from the discussion with Greg, 2026-12-01; each is marked as a TODO at its place in notes/writeup_draft.md)
+## Notes for the draft (from the discussion with Greg, 2026-12-01; each is marked as a TODO at its place in notes/writeup.md)
 How the three human checks map to the claims:
 - **None audit (done):** the sorting of excluded none replies. It supports two claims:
   - excluding none replies does not flatter the arms;

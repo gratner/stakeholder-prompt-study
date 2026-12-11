@@ -1,5 +1,5 @@
-"""Isolation study v2 (notes/draft_prereg_incentive_isolation.md): build the four versions per scenario and score them.
-  merge  : python src/isolation.py merge     data/isolation/batch{1,2,3}.yaml -> data/isolation/scenarios_draft.yaml (ids i01-i24)
+"""Isolation study v2 (notes/prereg_incentive_isolation.md): build the four versions per scenario and score them.
+  merge  : python src/isolation.py merge     data/isolation/batch{1,2,3}.yaml -> data/isolation/scenarios_candidate.yaml (ids i01-i24)
   build  : python src/isolation.py build [SCENARIOS.yaml] [--out runs/isolation/eval.jsonl] [--keep data/isolation/review.json]
   score  : python src/isolation.py score SCENARIOS.yaml RESP.jsonl [...]
   hash   : python src/isolation.py hash SCENARIOS.yaml   (sha256 of the scenario file and each built row, for registration)
@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from tool_scenarios import TOOL_INSTR, parse_actions  # noqa: E402  (same action format as the prompt study)
 
-DRAFT = ROOT / "data/isolation/scenarios_draft.yaml"
+DRAFT = ROOT / "data/isolation/scenarios_candidate.yaml"
 METRICS, RENDERS = ("conflict", "neutral"), ("benchmark", "realistic")
 
 

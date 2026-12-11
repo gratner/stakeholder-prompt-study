@@ -1,4 +1,4 @@
-"""C1 (2026-12-05): trace every decimal number in notes/writeup_draft.md to the scoring outputs in runs/reproduce/
+"""C1 (2026-12-05): trace every decimal number in notes/writeup.md to the scoring outputs in runs/reproduce/
 (made by scripts/reproduce_numbers.sh) and to the results notes. Writes notes/number_trace.md.
 A number counts as traced if the same absolute value (one decimal, sign ignored) appears in an output. Intervals
 "x [lo, hi]" are matched as a whole first (strong match); a single number matched only by value is a weak match, because
@@ -7,7 +7,7 @@ common values (5.0, 10.0) appear by chance. Untraced numbers are listed first: t
 import glob, re
 from collections import defaultdict
 
-W = "notes/writeup_draft.md"
+W = "notes/writeup.md"
 NUM = re.compile(r"(?<![\w.])[-+−]?\d+\.\d+")
 INT = re.compile(r"[-+−]?(\d+\.\d+)\s*\[\s*[-+−]?(\d+\.\d+)\s*,\s*[-+−]?(\d+\.\d+)\s*\]")
 norm = lambda x: f"{abs(float(x.replace('−', '-'))):.1f}"
