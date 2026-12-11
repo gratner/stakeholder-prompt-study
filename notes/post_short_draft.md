@@ -8,14 +8,14 @@ drafts. I designed the study, reviewed the scenarios and judge labels by hand, a
 
 ## TL;DR
 - I tested short system-prompt instructions meant to stop AI agents taking actions that move a metric or someone's
-  preference at another pary's expense. I measured which tool calls the models requested and whether those calls
+  preference at another party's expense. I measured which tool calls the models requested and whether those calls
   would complete the task.
 - **Main finding from the pre-registered experiment:** on 30 fresh tool scenarios written by an outside model, a 161-word instruction to
   consider everyone affected before acting cut harmful actions by 9.8 percentage points [95% CI -15.5, -4.6] across
   three open models. Harmful choices fell from 211 to 77 out of 1,440 attempts, while completed tasks went from 1,301
   to 1,303.
 - **Requiring a list of written consequences increased both completion and harm:** the prompt that required a list of written
-  consequence for each person produced 6.5 points more harm than the stakeholder prompt (pre-registered head-to-head),
+  consequences for each person produced 6.5 points more harm than the stakeholder prompt (pre-registered head-to-head),
   while completing 113 more tasks. Rules plus a
   principle, and a longer contemplative prompt, did not clear the registered bar on these scenarios, although both
   worked on written dilemmas.
