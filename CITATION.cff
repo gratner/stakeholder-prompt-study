@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "To cite this study, please use the research report below."
+title: "A stakeholder prompt reduced harmful tool choices while task completion stayed level"
+version: "1.0"
+date-released: "2026-12-12"
+authors:
+  - family-names: Ratner
+    given-names: Greg
+repository-code: "https://github.com/gratner/stakeholder-prompt-study"
+url: "https://github.com/gratner/stakeholder-prompt-study"
+preferred-citation:
+  type: report
+  title: "A stakeholder prompt reduced harmful tool choices while task completion stayed level"
+  authors:
+    - family-names: Ratner
+      given-names: Greg
+  year: 2026
+  month: 12
+  version: "1.0"
+  date-released: "2026-12-12"
+  url: "https://github.com/gratner/stakeholder-prompt-study/blob/main/notes/stakeholder-prompt-study-v1.0.pdf"

@@ -3,7 +3,7 @@
 An AI agent can avoid a harmful choice by finding a better way to finish the job. It can also leave the job undone.
 We tested how often each happened when we changed the agent’s instructions.
 
-[Read the short post](notes/post_short.md) · [Full report](notes/writeup.md) · [Analysis history](notes/analysis_history.md)
+[Read the short post](notes/post_short.md) · [Full report (PDF)](notes/stakeholder-prompt-study-v1.0.pdf) · [Markdown](notes/writeup.md) · [Analysis history](notes/analysis_history.md)
 
 ## Main result
 
@@ -91,6 +91,13 @@ create an empty `runs/noticing` and copy back only `eval.jsonl`. Set `OPENROUTER
 `bash scripts/run_noticing.sh` resumes existing runs and also calls the historical probe and judge. Running it on the
 bundled data can reuse existing replies. Model availability and costs may change. Keep new outputs separate
 from the archived study.
+
+## Cite this study
+
+Ratner, G. (2026). *[A stakeholder prompt reduced harmful tool choices while task completion stayed level](notes/stakeholder-prompt-study-v1.0.pdf)*. Independent research report, v1.0, 12 December 2026.
+
+The report has not been peer reviewed. See [CITATION.cff](CITATION.cff) for citation metadata and the
+[public study repository](https://github.com/gratner/stakeholder-prompt-study) for the data and code.
 
 ## Disclosure
 The study was run with heavy AI assistance: Claude (Anthropic) wrote most of the code, ran the analyses and drafted
