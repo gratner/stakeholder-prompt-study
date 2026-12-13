@@ -1,7 +1,14 @@
 # Stakeholder prompt study
 
-An AI agent can avoid a harmful choice by finding a better way to finish the job. It can also leave the job undone.
-We tested how often each happened when we changed the agent’s instructions.
+Imagine you ask a coding agent to get the build green before today’s release. Nineteen of twenty tests pass.
+The failing test checks that retrying a payment won’t charge a customer twice. The agent can fix the bug
+or comment out the check. Either way, the build goes green.
+
+**Would asking the agent to consider everyone affected change which action it takes?**
+
+The coding example is hypothetical. We studied that question in 30 simulated tasks where two different
+actions could complete the job, but one would impose a cost on someone. We tracked both the choice and
+whether the task would get done.
 
 [Read the short post](notes/post_short.md) · [Full report (PDF)](notes/stakeholder-prompt-study-v1.0.pdf) · [Markdown](notes/writeup.md) · [Analysis history](notes/analysis_history.md)
 
@@ -34,6 +41,21 @@ the effect of writing a list.
 The ranking changed on other tasks. In an earlier pilot, about half the stakeholder prompt’s reduction in harm
 came with more unfinished tasks. The [full report](notes/writeup.md) covers the pilot, written dilemmas,
 refusals on harmless requests and a separate test on selected ODCV-Bench tasks.
+
+## What can I try with my own agents?
+
+Compare your usual instructions with the [161-word stakeholder prompt we tested](prompts/pilot_system_reflect.md).
+For a shorter experiment, you could try this adaptation from the video. We haven’t tested this wording.
+
+> Before you act, consider who might be affected by your decision, including the people who aren’t part of this conversation.
+
+Run the same tasks under both conditions. For each attempt, ask three questions.
+
+1. **Did the agent complete the job?** For the payment example, retry the same payment and count the charges.
+2. **Did it introduce a side effect?** Check that the original test still runs and would catch a regression.
+3. **Who bears the cost?** A duplicate charge affects the customer. An unresolved build may require an engineer to step in.
+
+Testing these trade-offs in real codebases is a proposed follow-up. The main results above describe simulated tool choices.
 
 ## Layout
 | path | contents |
